@@ -1,0 +1,23 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+4,a,Figure4a_in_house_scatter.csv,"118 donor-pMHC observations; original values, +1 display values and Pearson inclusion flag.",118,10,Figure4.R,78d215b60d96dcdc17d80d56b262c679
+4,a,Figure4a_pearson_annotation.csv,"Pearson annotation computed on the 54 flagged observations, before log transformation.",1,3,Figure4.R,a6be4676a67846bf7317be336e0f3bdf
+4,a,Figure4a_log10_trend.csv,Dashed lm curve from the actual plotted layer; both x and y are log10 display coordinates.,80,2,Figure4.R,6ac6b7f34af251da037c01a2da93694b
+4,b,Figure4b_in_house_frequencies.csv,Bulk-frequency measurements and saved single-cell detection status; frequency units retained from the combined input.,118,8,Figure4.R,0a1504e29d3b4bb0607adfb7010f69d6
+4,b,Figure4b_log10_box_summary.csv,Actual boxplot summary after log10 transformation; x=1 is undetected and x=2 is detected. Individual observations are in the preceding table.,2,7,Figure4.R,b49aa0361f43aa93a5baf7be1b43cb9b
+4,c,Figure4c_metrics.csv,Plotted processing-stage metrics and their TP/FP/FN counts.,4,7,Figure4.R,789f4aa0109f27092765015b9d86eda7
+4,c,Figure4c_assignment_inputs.csv,Full assignment inputs for each processing state used to calculate donor-response metrics.,998,6,Figure4.R,ca456759489e423e1232f008691b1681
+4,d,Figure4d_pair_membership.csv,One row per productive paired-junction-DNA/peptide key in either permutation-filtered set; two logical membership columns.,155,3,Figure4.R,f1c075ab9510331c011175184d36415b
+4,d,Figure4d_region_counts.csv,Three observed regions for the two filtered sets; fractions use their combined union; displayed labels contain counts only.,3,4,Figure4.R,683d9ed1bcd9f99121ebba0a3f7f0535
+4,d,Figure4d_overlap_summary.csv,"Filtered method totals, shared and method-specific counts, union size and Jaccard overlap.",1,7,Figure4.R,1e2794ea3c4903a28ab6eed2e42aa73a
+4,d,Figure4d_assignment_inputs.csv,Rosner and Extreme clone-pMHC assignments with within-clone and fresh permutation p-values.,886,6,Figure4.R,9d8f4c146ad17a25c95e71c3087ea104
+4,"c,d",Figure4cd_fresh_permutation_values.csv,Fixed-seed fresh permutation values shared across c/d methods for each clone-pMHC pair.,556,3,Figure4.R,3519d607d589ddf479ccc7c9dcb45345
+4,"c,d",Figure4cd_assignment_settings.csv,"Assignment and permutation settings, including the aggregation used for each data layer.",3,12,Figure4.R,c344ab9957fb8e65c58eaaf0af7725ea
+4,"c,d,e",Figure4cde_bulk_reference.csv,118 positive donor-pMHC responses in the bulk-screen reference; value is the bulk estimated cell number.,118,3,Figure4.R,bfde48ac130280e4e8e1aafeee8fe9e7
+4,"c,d,e",Figure4cde_evaluated_pmhcs.csv,42 pMHCs defining the QC and threshold-evaluation universe; this is a subset of bulk-assayed pMHCs.,42,1,Figure4.R,3a5b7fee7a133a33c58b14cc213a88dc
+4,"c,d,e",Figure4cde_clone_donor_mapping.csv,Clone-to-donor mapping used to collapse assignments to donor-pMHC responses.,3553,2,Figure4.R,021c45df4cea61b776cafe9a7fda2f3a
+4,e,Figure4e_threshold_metrics.csv,"All 47 threshold rows with counts, precision, sensitivity, display x and natural log of retained donor responses.",47,11,Figure4.R,f888c17a7d7f47d7d842f43303a65530
+4,e,Figure4e_saved_metric_inputs.csv,Saved permutation/confidence inputs before threshold filtering; comparison values retain the explicit missing/nonpositive handling. Rosner uses panel d assignment inputs.,8218,5,Figure4.R,cd2bf25da8cc1201589aa7606dcf870d
+4,e,Figure4e_input_definitions.csv,"Input source, strict inequality, secondary filter and unit for each threshold profile.",3,5,Figure4.R,9bb18914c12c2ebc5b233de1c7e85524
+4,all,Figure4_inputs.csv,Input-file identities and MD5 checksums for this run.,2,3,Figure4.R,a853f02128989cd8a11a385478868cc6
+4,all,Figure4_package_versions.csv,Package versions used by the reproduction script.,13,2,Figure4.R,830a2370b95a98d29df11f807e960710
+4,all,Figure4_reproduction_notes.csv,Panel-specific calculation and input definitions.,5,2,Figure4.R,b619664db11347201ed4ad4545bdf7de

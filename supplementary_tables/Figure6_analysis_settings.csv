@@ -1,0 +1,41 @@
+stage,setting,value
+cohort,dataset,in-house
+cohort,layer,scale.data
+cohort,aggregation,median
+cohort,features,100
+cohort,clone_unit,donor-qualified clone
+cohort,reference_rule,stored positive assignment and productive alpha+beta chains
+cohort,reference_confidence_filter,none
+cohort,reference_size_filter,none
+cohort,validation_cohort,all stained pairs; unresolved retained explicitly
+cohort,delta_source,frozen saved full-panel assignment metric; missing remains missing
+controlled_calling,component,controlled Rosner assignment on frozen median scale.data
+controlled_calling,zero_handling,keep_panel
+controlled_calling,negative_handling,clip to zero after ascending sort
+controlled_calling,kmax,10
+controlled_calling,k_rule,"min(kmax,n_effective-2)"
+controlled_calling,computational_minimum_n,3
+controlled_calling,rosner_alpha,0.001
+controlled_calling,params,remove_topx
+controlled_calling,remove_for_params,2
+controlled_calling,actual_removed_for_background,1
+controlled_calling,decision,target belongs to score-gap selected set after Rosner Outlier decision
+controlled_calling,additional_pvalue_filter,"none; derived p-values, rounding and BH not computed"
+controlled_calling,warning_interpretation,namespace sample-size/k warnings retained; not demonstrated nominal error control
+controlled_calling,zero_sd_interpretation,literal Inf/NaN-statistic behavior retained and separately flagged
+controlled_calling,tied_mapping,all boundary ties retained; old p-vector mismatch diagnostic does not invalidate membership
+sampling,panel_sizes,3; 5; 8; 10; 12; 15; 20; 25; 30; 40; 50; 75; 100
+sampling,repetitions,200
+sampling,seed,61001
+sampling,rosner_alpha,0.001
+sampling,additional_pvalue_filter,none
+sampling,RNG,Mersenne-Twister/Inversion/Rejection
+sampling,pair_seed,seed + pair_index*1009
+sampling,sampling,target retained; uniform permutation of all other features; nested prefixes across sizes; original feature order restored before testing
+sampling,full_panel,deterministic evaluation reused across repetitions; Monte Carlo interval is exact
+sampling,uncertainty,"pointwise Monte Carlo uncertainty from panel composition, not biological confidence intervals"
+sampling,workers,4
+sampling,parallelism,"independent target chunks; seeds fixed by pair_index for frozen inputs, independent of worker count"
+minimum_size,required_probability,0.90
+minimum_size,rule,smallest tested size above the target at every larger tested size
+minimum_size,interpretation,descriptive discrete-grid estimate; no simultaneous confidence guarantee

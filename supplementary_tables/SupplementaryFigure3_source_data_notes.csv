@@ -1,0 +1,15 @@
+note
+These files contain the numerical data used to plot this supplementary figure.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Panels use the saved ones and tenx objects. Entropy is read from misc$noise_score.
+"Panel a shows four selected clone-pMHC examples. The GEV density uses fitted location, scale and shape."
+Panel b uses the first GEM per clone for sparse raw counts and clone means for data/scale.data.
+"Panel b Rosner settings: alpha 0.001, minimum 4 GEMs, remove_topx 2, t distribution. Extreme settings: regular Gumbel, alpha 0.01, minimum 3 GEMs, double_loc_scale TRUE. No additional within-clone p filter is applied."
+"Panel b uses seed 100 and 1000 permutations, mean clone signal and all-GEM observed stability, Fisher df 4, no adjustment and 3-digit rounding."
+Panel b bulk reference contains positive donor-pMHC responses. Only represented donors and reference-positive panel antigens enter QC; these are donor-response comparisons rather than individual knock-in labels.
+Panel c uses separated within-clone p+0.001<0.1 for in-house and encoded within-clone-p string<0.05 before expansion for tenx. Source-table flags identify selected records.
+"Panels c/e display -log10(p+0.001); the panel-e line is -log10(0.05). Boxplots show median, IQR and 1.5 IQR whiskers; jitter seeds are fixed."
+"Panel d illustrates random clone-sized groups from all GEMs, with clone-specific observed means and stability. Titles display the saved assignment p-values."
+Panel e applies extract_pairs productive-chain filtering and picks the first minimum-p assignment per clone.

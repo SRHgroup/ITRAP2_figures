@@ -1,0 +1,28 @@
+# Downloaded datasets are supplied through Zenodo.
+/input_data/in_house/
+/input_data/tenx/
+/input_data/saved_objects/
+/input_data/reference/
+/input_data/experimental/*
+!/input_data/experimental/README.md
+/ones.Rds
+/10x_Dataset_NOGEX_.Rds
+/in_house_inputs.zip
+/tenx_inputs.zip
+/ITRAP2_bulk_validation.csv
+/ITRAP2_TCR-PMHC_validation.csv
+
+# Generated objects and graphics; plotting tables remain tracked.
+/outputs/
+/figures/
+/Rplots.pdf
+/*_panels.pdf
+
+# Local R sessions, caches and editor files.
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.cache/
+__pycache__/
+.DS_Store

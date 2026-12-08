@@ -1,0 +1,15 @@
+setting,value
+dataset,tenx
+donor,ds1
+assay,pMHC
+left_layer,counts
+right_layer,scale.data
+clone_selection,stored clone_size > 5
+within_clone_p_cutoff,0.001
+permutation_p_cutoff,0.05
+maximum_display_GEMs,16000
+display_sampling_seed,123
+colour_seed,3
+raw_breaks,"0,5,10"
+smoothed_breaks,"-5,0,10"
+source,SupplementaryFigure1.R

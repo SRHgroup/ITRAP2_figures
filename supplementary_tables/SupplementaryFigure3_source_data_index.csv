@@ -1,0 +1,19 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+3,a,SupplementaryFigure3a_signal.csv,Mean saved scale.data signal across every pMHC for four example clones; is_target gives the red-line position.,400,7,SupplementaryFigure3.R,4d8261f8932a1d99981583ecb02f9a2e
+3,a,SupplementaryFigure3a_density.csv,GEV density curve using the fitted scale; count_scale equals density times number of pMHCs times histogram bin width.,40000,4,SupplementaryFigure3.R,afbcb3dde5d232a1809156e1e5dd306e
+3,a,SupplementaryFigure3a_parameters.csv,"GEV fitted parameters, optimizer convergence, clone sizes and histogram bin width.",4,9,SupplementaryFigure3.R,3f799c34c796f29d01ac0a398c1e88fe
+3,b,SupplementaryFigure3b_metrics.csv,"Donor-pMHC TP/FP/FN and unshifted F1, precision and sensitivity for two methods and four processing stages.",8,8,SupplementaryFigure3.R,a7383364fb250df7bbd5770b6ad4d006
+3,b,SupplementaryFigure3b_assignments.csv,All candidate clone-pMHC assignments entering each method and processing stage; filtered stage retains p < 0.05.,3810,7,SupplementaryFigure3.R,df87552e1d461c84637a35cdca149a79
+3,b,SupplementaryFigure3b_permutations.csv,"Fixed-seed 1000-permutation combined p-values for the union of smoothed candidates, with all-GEM observed stability.",776,3,SupplementaryFigure3.R,77544a6d55c85d4a62dfbbc091558bd8
+3,b,SupplementaryFigure3b_bulk_reference.csv,"Existing positive donor-pMHC bulk reference, identical to Figure4cde_bulk_reference.csv; absent donors are excluded.",118,3,SupplementaryFigure3.R,bfde48ac130280e4e8e1aafeee8fe9e7
+3,b,SupplementaryFigure3b_donor_clone_map.csv,Saved donor membership for clones; required to reconstruct donor-pMHC QC from the assignment table.,3553,2,SupplementaryFigure3.R,021c45df4cea61b776cafe9a7fda2f3a
+3,b,SupplementaryFigure3b_fit_notes.csv,Constant-score exclusions where the extreme-value distribution fit is undefined.,0,4,SupplementaryFigure3.R,8906ae1cd99e35888ffb61d06ded5148
+3,b,SupplementaryFigure3b_settings.csv,Assignment and permutation settings for panel b.,2,12,SupplementaryFigure3.R,d3c67f3d18248b06d131c907ab8141f5
+3,c,SupplementaryFigure3c_pairs.csv,"Saved assignment pairs, p-values, pre-expansion selection flags, HLA and plotted -log10(p +0.001).",79064,12,SupplementaryFigure3.R,0f46b2b8c4441fb0253e4e0e05fdbbb1
+3,c,SupplementaryFigure3c_pmhc_entropy.csv,Individual saved pMHC entropy values; no entropy recomputation or downsampling.,150,5,SupplementaryFigure3.R,d07a71715fd8317fbea9d01820c6248d
+3,c,SupplementaryFigure3c_mean_entropy.csv,Mean saved pMHC entropy and number of pMHCs per HLA allele.,19,5,SupplementaryFigure3.R,6cb65d80f7861c90c82ec1aa27b66619
+3,d,SupplementaryFigure3d_null_draws.csv,"1000 clone-size-matched random GEM groups, sampled from all in-house GEMs; means and positive-GEM fractions.",2000,6,SupplementaryFigure3.R,f7c4f301ef40c960f0bc5e6e6929ec68
+3,d,SupplementaryFigure3d_observed.csv,"Observed clone-specific means and fractions; displayed p-values are saved assignments, not recomputed from these illustrative histograms.",2,7,SupplementaryFigure3.R,ea5cab8d3f6227a645b34a8ad2fe07ed
+3,e,SupplementaryFigure3e_pairs.csv,One saved assigned pMHC with smallest permutation p-value per clone after extract_pairs productive-chain filtering; ties retain source order.,40734,7,SupplementaryFigure3.R,11e4ae28e7033ecd15eecf8af417a857
+3,all,SupplementaryFigure3_inputs.csv,Input paths and checksums recorded before loading.,3,3,SupplementaryFigure3.R,865055f9a1ca78b899d31429378b4842
+3,all,SupplementaryFigure3_packages.csv,Package versions for the figure calculation.,14,2,SupplementaryFigure3.R,3ccf64c1127ad7bc662f4a74ad64810a

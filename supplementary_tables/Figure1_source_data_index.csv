@@ -1,0 +1,20 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+1,b,Figure1b_in_house_heatmap_values.csv,Raw UMI values in the plotted BC390 heatmap; all zeros retained.,44100,6,Figure1.R,5f654c94fa6b4a239d4bb536fe3372f5
+1,b,Figure1b_heatmap_GEM_order.csv,Exact heatmap column order and stored clonotype/size annotations.,441,5,Figure1.R,a56c78d6c7283f675bc10d87d28f3c1c
+1,b,Figure1b_heatmap_rows_and_entropy.csv,"Heatmap row order, pMHC/HLA identifiers and saved entropy bar annotations.",100,5,Figure1.R,b1e8a11d0cb6da6a91918ed0054d7d40
+1,c,Figure1c_HLA_entropy_points.csv,Every finite saved pMHC entropy observation used by the two HLA plots.,150,5,Figure1.R,0e112549c86399bbe267a63c5e83469a
+1,c,Figure1c_HLA_entropy_boxplots.csv,"Exact ggplot2 hinges, medians and whiskers; source points also retain outliers.",19,8,Figure1.R,c9ec76d7619f33c87b9f5edf6e9b61fb
+1,d,Figure1d_reference_GEM_mapping_and_entropy_bins.csv,"All frozen representatives, old/current clones and sizes, retention and bin counts used for entropy.",10618,16,Figure1.R,ecac3a5f4ec3825570d75134fa5b0cea
+1,d,Figure1d_clone_size_entropy_points.csv,Unjittered final representative-GEM entropy observations and current clone-size bins.,10305,9,Figure1.R,62e8967f058828a0a4cb1b4cbc6f4cac
+1,d,Figure1d_entropy_quantile_boundaries.csv,Type-7 nonzero-UMI boundaries across all 10x GEMs; first boundary replaced by zero before findInterval.,200,5,Figure1.R,890894dbd5ec123ac9dc4f5f4e0c530d
+1,d,Figure1d_entropy_boxplots.csv,Exact plotted ggplot2 boxplot statistics after applying the y-axis limits.,5,7,Figure1.R,5688db13dc702fbaede87174a78fbb7b
+1,d,Figure1d_Wilcoxon_annotations.csv,"Two-sided default wilcox.test comparisons used by ggsignif, with exact p-values and displayed labels.",4,10,Figure1.R,cf323a5ba49248fed54778c662116e11
+1,e,Figure1e_example_clone_raw_values.csv,Exact raw UMI values for the 38-GEM example: common input for the heatmap and unjittered strip points.,1064,6,Figure1.R,ca94b8b0bbf552f3d3e54a20d0633cac
+1,e,Figure1e_feature_annotations.csv,"Top-to-bottom feature order, summed UMI, displayed npos (>2) and plotted concordance.",28,8,Figure1.R,575c106e5551e9cc083991f8625530b2
+1,e,Figure1e_example_clone_GEM_order.csv,Exact GEM order of the small heatmap; all GEMs belong to the named example clonotype.,38,3,Figure1.R,fcbfc6adac5f75febb25d71d2a4d9704
+1,f,Figure1f_raw_assignment_heatmap_values.csv,"Raw UMI values in the fixed 24-row assignment heatmap, including all zeros.",10584,6,Figure1.R,f0ea34f462f73cad9decc7a2110af1c5
+1,f,Figure1f_heatmap_GEM_annotations.csv,"Heatmap GEM order, clones and raw-count assignment annotations shown above the matrix.",441,7,Figure1.R,3a72ea112620b735ea46b7824228477f
+1,f,Figure1f_assignments_and_highlight_frames.csv,"Selected adjusted Rosner p-values (<0.01), score and frame positions; out-of-display assignments flagged.",37,10,Figure1.R,7c6595a2b4cdf30a2b8f43c6b8fe4d32
+1,f,Figure1f_Rosner_score_inputs.csv,"All raw first-GEM scores supplied to Rosner preprocessing, including features not displayed in f.",2300,4,Figure1.R,5bea7d2072e516ae405ee41e872fcb63
+1,"b,c,d,e,f",Figure1b_c_d_e_f_input_provenance.csv,"Input files used by this execution, with checksums; the manifest checks d but does not supply plotted entropy.",3,3,Figure1.R,e582a723658256420053ff475ea0890d
+1,"b,c,d,e,f",Figure1b_c_d_e_f_settings.csv,Explicit numerical/display settings and reference-retention counts for these source tables.,27,3,Figure1.R,ce43dbc5d020e1c5dc0092270016fca1

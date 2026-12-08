@@ -1,0 +1,26 @@
+parameter,value
+clone,3487_2473
+display_layer,scale.data
+permutation_layer,data
+raw_sum_threshold,10
+npos_threshold,2
+concordance_z,1.2
+concordance_fraction,0.5
+exclude_top_pmhc,TRUE
+permutation_seed,100
+jitter_seed,101
+n_permutations,1000
+stability_threshold,1
+observed_stability,all GEMs
+fisher_df,4
+adjustment,none
+p_digits,3
+display_offset,1e-04
+RNG_kind,Mersenne-Twister
+RNG_normal_kind,Inversion
+RNG_sample_kind,Rejection
+permutation_reference_GEMs,8141
+sampling_replacement,FALSE
+significance_line_p,0.05
+significance_line_x,1.30102999566398
+row_order,row_index 1 is the top plotted feature

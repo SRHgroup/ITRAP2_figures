@@ -1,0 +1,5 @@
+filename,original_path,original_md5,frozen_md5,bytes,delimiter
+tenx_ICON_comparison_input.csv,/net/kvasir/pool/projects1/pmhc_denoise/itrap_dataset/itrap_dataset/pmhc_lists/icon.csv,a1cc7b9a309bfa304189dbed6658e891,a1cc7b9a309bfa304189dbed6658e891,357889,comma
+tenx_ITRAP1_comparison_input.csv,/net/kvasir/pool/projects1/pmhc_denoise/itrap_dataset/itrap_dataset/pmhc_lists/ITRAP.csv,e73d24b1045dd506dc35afb857782854,e73d24b1045dd506dc35afb857782854,445521,comma
+tenx_ITRAP2_historical_comparison_input.tsv,/net/kvasir/pool/projects1/pmhc_denoise/itrap_dataset/itrap_dataset/pmhc_lists/itrap2_TCR_pMHC_final.tsv,bb8d0a7b05c467298cd694aeed091a8d,bb8d0a7b05c467298cd694aeed091a8d,36033266,space; original extension retained
+tenx_TCR_similarity_input.csv,/net/kvasir/pool/projects1/pmhc_denoise/delta_similarity_per_method.csv,d4f3e0ad76add3c19587a9284e4baf45,d4f3e0ad76add3c19587a9284e4baf45,1995,space; original extension retained

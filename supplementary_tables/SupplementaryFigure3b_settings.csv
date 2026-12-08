@@ -1,0 +1,3 @@
+method,min_clone_size,alpha,remove_for_params,pvalue_distribution,within_clone_BH,raw_aggregation,dense_aggregation,permutation_seed,n_permutations,permutation_threshold,permutation_stability_reference
+Rosner,4,0.001,2,t,FALSE,first GEM when counts layer is sparse,mean,100,1000,0.05,all_gems
+Extreme_dist,3,0.01,__MISSING__,Gumbel,FALSE,first GEM when counts layer is sparse,mean,100,1000,0.05,all_gems

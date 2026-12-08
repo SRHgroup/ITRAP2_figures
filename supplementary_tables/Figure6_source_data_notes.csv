@@ -1,0 +1,36 @@
+note
+These files contain the numerical values and annotations used by the figure script.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Seed 100; assumed external scores length 0 controls only its >25 guard. Pseudobulk aggregation is median; Rosner default tail is t.
+Saved assignments define protected target pMHCs. The installed extract_pairs helper retains productive alpha/beta pairs; no biological validation labels or confidence filter enter panels a/b.
+"Active external-scores<=25 branch: the source zero-handling guard is FALSE, so zeros are retained and only the sampled non-target feature is removed each step. The alternative keep-27/drop-zero branch remains inactive; nominal and effective feature counts are both exported."
+The source caps k using pre-processing n and stops at the first missing top-k expected outlier or Rosner error. Expected assignments outside the current top-k are not part of its stop check; the other expected assignments do not enter this stop check.
+"Panel a counts first-failure clones, not all missed pairs. It omits failure at removal 1/2 and all Rosner errors, as the current source does; all omitted outcomes remain in the tables."
+Panel b sums expected features with raw helper P.Values<0.05 only while each clone is still evaluated. Its baseline is the number of unique stored beta/alpha/target sequence keys. The error/censoring counts are separate; this is not a full-panel biological accuracy curve.
+Histogram rendering omits 2 boundary bins containing 0 observed failure events; these bins remain in the source table with rendered=FALSE and an omission reason.
+"Panel b presentation uses width 0.9 identity columns, explicit 0/25/50/75/100 ticks and axis margins to avoid overlap; all source counts and x positions are unchanged."
+Both x axes show removal iterations. Panel b starts with the full-panel baseline at n_removed=0.
+The same helper may flag outliers using alpha 0.001 while panel-b counts use P.Values<0.05. These source criteria are preserved and are not interchangeable.
+These panels use the in-house dataset.
+Panels a/b set the zero-handling branch to retain zeros (legacy_scores_length=0).
+Panels a/b use one removal ordering per clone; c/d repeat panel-composition sampling. Their baseline counts and stopping criteria are defined separately.
+C/D use all100 measured pMHCs as the background pool. Every sampled panel includes its tested target; other members are sampled without knowing staining outcomes. Members are not presumed to be true nonbinders.
+"C/D freeze observed median smoothed signals, sort and clip negatives to zero, and keep every retained feature. Every sampled feature is retained, including zeros."
+"C/D retain Rosner-selected candidates at the configured alpha with k=min(10,m-2) and remove_topx2 (the actual helper removes one highest value). The assignment wrapper selects every signal at or above the smallest flagged outlier. No derived p-value, rounding, BH adjustment, permutation threshold or other additional filter enters the call."
+Full-panel calls are evaluated with the same median-signal rule as the subsampled panels. Their agreement with saved reference assignments is recorded separately from panel-size effects.
+"C/D probabilities are conditional on these observed signals and the specified panel-composition sampling scheme; they do not model new donors, cell sampling, staining competition, capture chemistry or sequencing-depth changes."
+"Below12 features, k is clamped to m-2. The number of candidate outliers and their Rosner critical values therefore depend on panel size; transitions reflect this algorithmic adaptation as well as sampled background."
+Small panels are computationally evaluated when possible; namespace n/k calibration-warning conditions remain explicit and must not be read as a guarantee of nominal false-positive control.
+"Repeated draws are independently target-conditioned compositions, not one common physical panel across all targets, and not independent biological replicates. Pointwise probability intervals and group draw ranges quantify composition uncertainty only."
+Small-panel assignment often uses the current helper zero-background-SD behavior: a nonzero selected signal gives an infinite statistic. Panel C separately displays that selected-call fraction; it is not evidence of calibrated power. No derived p-value is used in the alpha-only rule.
+Panel C retains all reference pairs. Lower/upper probability bounds and incomplete-evaluation flags are available for unsupported numerical states; m90 requires full evaluability at every size from the candidate minimum upwards. Tied signals do not create missing alpha-only candidate calls.
+Unsupported numerical states remain explicit; primary per-pair probability is missing if any draw is unsupported. Finite-case probabilities and worst-case bounds are provided. p_mapping_ambiguous records a p-value-vector length diagnostic; candidate membership remains defined and these alpha-only calls are retained.
+m90 is descriptive on the tested size grid and requires sustained >=90% estimated detection at every larger tested size. It is not a universal minimum or a confidence-qualified optimum.
+"Panel D includes all92 stained pairs (22yes,65no,5Unresolved), including the2 targets lacking saved assignment metrics. The five unresolved labels are displayed separately and are not relabelled negative."
+High assignment probability is desirable for positive stains; for negative stains it reflects persistent erroneous calling in this selected candidate cohort. No population-wide sensitivity/specificity is inferred.
+Original in-house clone_id769_2600 spans two donors; C/D use separate donor-qualified medians and flag inherited pooled metrics. Panels a/b use pooled clone groups. No original clone labels or matrices are changed.
+Panel C includes a tiny seeded horizontal jitter for overlapping points; all true values and the display mapping are exported. No vertical jitter changes minimum sizes.
+"No structural scores, F2-optimized gates, decision-tree fitting or threshold optimization enter C/D."
+No HLA-balanced sampling or independently defined negative-control pool is tested here. This experiment cannot establish a benefit of HLA diversity or a universal20-antigen requirement.

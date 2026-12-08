@@ -1,0 +1,4 @@
+metric,input,comparison,secondary_filter,unit
+Rosner,Panel d Rosner assignments,within-clone p < cutoff,none,Distinct donor-pMHC response
+Permutation,Saved ones.Rds assignments,permutation p < cutoff,none,Distinct donor-pMHC response
+Confidence,Saved ones.Rds assignments,confidence > cutoff,none,Distinct donor-pMHC response

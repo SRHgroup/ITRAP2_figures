@@ -1,0 +1,4 @@
+region,count,fraction_of_union,displayed_label
+Rosner+Permutation,12,0.07741935483870968,12
+Extreme+Permutation,33,0.2129032258064516,33
+Rosner+Permutation&Extreme+Permutation,110,0.7096774193548387,110

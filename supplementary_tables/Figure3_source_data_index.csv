@@ -1,0 +1,19 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+3,"a,c",Figure3ac_tenx_heatmap_values.csv,"Shared A/C raw-count matrix, including zeros; join row_index and gem_index to the row and GEM tables.",300840,3,Figure3.R,81581c9e2360bf65503fdc434a3fc23e
+3,"a,c",Figure3ac_tenx_heatmap_rows.csv,Displayed top-to-bottom pMHC order and unique assay barcode mapping for both heatmaps.,20,3,Figure3.R,3e8a952345edaeb07224dc11467dac0f
+3,"a,c",Figure3ac_tenx_heatmap_gems.csv,"Displayed left-to-right GEM order, clone membership and flags for the relationship between stored metrics and clone groups.",15042,12,Figure3.R,a5c6f95e1dbad2e26eeb0add64677d1d
+3,"a,c",Figure3ac_tenx_heatmap_clones.csv,"Displayed current clone order, sizes, inclusive matrix column bounds and annotation colours.",324,6,Figure3.R,a7f4b7101175d0ab0d3f38c6abb56480
+3,"a,c",Figure3ac_saved_assignments.csv,"Saved per-GEM assignments and p-values before display filtering, with A/C eligibility and displayed-row indicators.",22964,10,Figure3.R,3e1273c5aa19e6883128c95c0cb3d125
+3,a,Figure3a_assignment_frames.csv,"Panel A green frames: clone bounds, pMHC row and supporting-GEM counts/fractions for saved labels.",613,8,Figure3.R,a7641fa665589b8d37bef38d7365d9c7
+3,c,Figure3c_assignment_frames.csv,"Panel C green frames: clone bounds, pMHC row and supporting-GEM counts/fractions for saved labels.",125,8,Figure3.R,dd4b122e075e79afd3eef8f11b7d8405
+3,"a,c",Figure3ac_current_feature_union.csv,Full current union of saved assignment labels in annotation order; only the marked 20 rows are displayed.,49,3,Figure3.R,7c8064301769876fe89a3278f72444eb
+3,"a,c",Figure3ac_settings.csv,"Heatmap selection, layer, thresholds, displayed counts and interpretation of saved per-GEM assignments.",88,2,Figure3.R,6f3f702ef666ac3a05aa419cdc9864ba
+3,b,Figure3b_schematic_note.csv,Panel B is a separately prepared conceptual BioRender schematic and has no numerical source data.,1,2,Figure3.R,ea3701f475abff6b5d92657f81aea540
+3,d,Figure3d_clone_values.csv,"Exact D heatmap/scatter measurements, including display signal, raw count and scaled target-clone signal; y jitter changes no measured value.",1064,8,Figure3.R,eb0edd0e403873f825b27bbdf7726f26
+3,d,Figure3d_feature_statistics.csv,"D feature order, npos, concordance, permutation observed statistics, exceedances, component/combined p-values and plotted bar values.",28,17,Figure3.R,849806a6fb9cbc0a16a18c5cbcf835c5
+3,d,Figure3d_clone_gems.csv,"D target-clone GEM display order, donor and clone identifier.",38,4,Figure3.R,73f3fbc44aec6f72bf6afae6c355d3d4
+3,d,Figure3d_permutation_reference_values.csv,Full scaled reference matrix used by D permutations; row_index joins feature_statistics and gem_index joins permutation_reference_gems.,227948,3,Figure3.R,c82f9672d04ed6cbdddd342b0372ef03
+3,d,Figure3d_permutation_reference_gems.csv,"D permutation reference GEM order and target-clone membership, retaining the original sampling population.",8141,4,Figure3.R,6a684ae9ced90ca6da5bd2e890c9e6fa
+3,d,Figure3d_settings.csv,"D filtering, concordance, permutation/RNG, rounding and display settings.",25,2,Figure3.R,1f6a21239d20e3464c41d929ce29b48d
+3,"a,c,d",Figure3_inputs.csv,Saved input object paths and MD5 checksums taken by this run.,2,3,Figure3.R,9d1fb2b50a02a73021db1212cfbaa85e
+3,"a,c,d",Figure3_package_versions.csv,Versions of the packages used by this run.,13,2,Figure3.R,177025fb8ba5e56cea3306e0b061519b

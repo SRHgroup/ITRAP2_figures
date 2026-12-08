@@ -1,0 +1,14 @@
+note
+These files contain the numerical data used to plot this supplementary figure.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Venn and entropy-overlap comparisons use saved full_tcr_old and clone_size_old fields to join the supplied assignment tables. Heatmaps use clone_id and full_tcr.
+"The overall Venn uses the supplied ITRAP2 comparison table with permutation p<=0.05 and HLA matching. Peptide Venns and entropy-overlap use saved assignments with permutation p<0.05 and within-clone p<0.01, without HLA filtering."
+"Method-comparison inputs are supplied in supplementary_tables. The tenx_comparison_input_manifest.csv records paths, delimiters and checksums."
+"Source tables include comparison inputs, GEM mapping, matrix values and assignment-frame geometry."
+Green frames mark clone-pMHC assignments.
+"Heatmaps use raw counts with colour breaks 0,5,10. Clones with >5 GEMs are ordered by size, then clone_id; each donor is capped at 16000 GEMs with seed 123."
+Overlap uses the union across all three methods as denominator. An empty union is displayed as 0 and identified by unique_pairs=0 and empty_union=TRUE.
+"Entropy is read from the saved object, including negligible negative floating-point values near zero."
+"Method overlap measures assignment agreement, not experimental accuracy."

@@ -1,0 +1,24 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+5,a,SupplementaryFigure5_external_delta_similarity_input.csv,Supplied TCR sequence-similarity results used for panel a.,72,4,SupplementaryFigure5.R,6c504a749bb854bdf60374c984e4bc72
+5,"a,b,c",SupplementaryFigure5_external_comparison_pairs.csv,Supplied ICON/ITRAP1 paired-CDR3 assignments with clone-size mapping.,10457,7,SupplementaryFigure5.R,a2752323ff49435e3de43e396e4367e8
+5,a,SupplementaryFigure5_historical_itrap2_metrics.csv,"Supplied ITRAP2 comparison input, including p-values, rank, HLA matching and clone size.",44165,12,SupplementaryFigure5.R,f8694a0adaad805d379d937c4bfc44a6
+5,a,SupplementaryFigure5_a_bar_values.csv,"Assignment counts and supplied similarity values; mean rows, negative count display, shifted baseline explicitly retained.",75,9,SupplementaryFigure5.R,f2b551cf5724d3e0cca51c83f354c849
+5,b,SupplementaryFigure5_b_comparison_pairs.csv,Comparison set for clones with >=3 GEMs; distinct beta-alpha-peptide keys.,3288,6,SupplementaryFigure5.R,3ad5f5d15221d6ea8a9774688c5406d4
+5,b,SupplementaryFigure5_b_overlap_values.csv,Pairwise and all-three intersections divided by three-method union; saved entropy retained.,200,8,SupplementaryFigure5.R,429f502d0d9a5dcb50fe3f1dfac60606
+5,b,SupplementaryFigure5_b_row_order.csv,Heatmap row order and sidebars; counts above2500 clipped only for display.,50,10,SupplementaryFigure5.R,8b2137fddc7ad9af9f6e861f5e517350
+5,c,SupplementaryFigure5_c1_original_raw_values.csv,Raw UMI counts for displayed GEMs; no denoising re-estimated.,10000,5,SupplementaryFigure5.R,33729377502f6f20cbd0b170a5c73224
+5,c,SupplementaryFigure5_c1_original_GEM_order.csv,Displayed clone groups and method-specific GEM assignment flags.,10000,10,SupplementaryFigure5.R,42ad732d3b8191f60bafc95d798e94fb
+5,c,SupplementaryFigure5_c1_filtered_raw_values.csv,Raw UMI counts for displayed GEMs; no denoising re-estimated.,10000,5,SupplementaryFigure5.R,ab0ec8677e97914dc19f16409ba85f04
+5,c,SupplementaryFigure5_c1_filtered_GEM_order.csv,Displayed clone groups and method-specific GEM assignment flags.,10000,10,SupplementaryFigure5.R,fb734b2fe30cbcb77ee836eec9c85f76
+5,c,SupplementaryFigure5_c2_original_raw_values.csv,Raw UMI counts for displayed GEMs; no denoising re-estimated.,10000,5,SupplementaryFigure5.R,a7ee1d527a613a26f72cfa9a0849033d
+5,c,SupplementaryFigure5_c2_original_GEM_order.csv,Displayed clone groups and method-specific GEM assignment flags.,10000,10,SupplementaryFigure5.R,4edbaacec3fc3029fc92ac8e38098294
+5,c,SupplementaryFigure5_c2_filtered_raw_values.csv,Raw UMI counts for displayed GEMs; no denoising re-estimated.,10000,5,SupplementaryFigure5.R,7f81d6cf15a02e608d5662abf9000fe3
+5,c,SupplementaryFigure5_c2_filtered_GEM_order.csv,Displayed clone groups and method-specific GEM assignment flags.,10000,10,SupplementaryFigure5.R,2f9774dac6b4673779f31b12da7f0b8e
+5,c,SupplementaryFigure5_c3_original_raw_values.csv,Raw UMI counts for displayed GEMs; no denoising re-estimated.,10000,5,SupplementaryFigure5.R,72a87670453b4ad98b62c590ef56a540
+5,c,SupplementaryFigure5_c3_original_GEM_order.csv,Displayed clone groups and method-specific GEM assignment flags.,10000,10,SupplementaryFigure5.R,d3d3190d729f817ef511e690f26fb7e8
+5,c,SupplementaryFigure5_c3_filtered_raw_values.csv,Raw UMI counts for displayed GEMs; no denoising re-estimated.,10000,5,SupplementaryFigure5.R,494918848e664a37741c9bdfd63c0018
+5,c,SupplementaryFigure5_c3_filtered_GEM_order.csv,Displayed clone groups and method-specific GEM assignment flags.,10000,10,SupplementaryFigure5.R,c044772f73838c3a4757236df23e451c
+5,c,SupplementaryFigure5_c_threshold_label_audit.csv,"Per-GEM assignment flags at within-clone cutoffs 0.001 and 0.01, both with permutation p<0.05.",30000,7,SupplementaryFigure5.R,169a70742fb2db086d223c91adeaf235
+5,c,SupplementaryFigure5_c_ICON_flag_audit.csv,Saved ICON flags and peptide-specific flags calculated from ICON paired-CDR3 membership.,30000,6,SupplementaryFigure5.R,7d664d97a0ef9f985af35f7e26bfb62b
+5,all,SupplementaryFigure5_inputs.csv,Inputs and MD5 hashes.,6,3,SupplementaryFigure5.R,0ab6e27f99bead478c3a7146772c4e46
+5,all,SupplementaryFigure5_package_versions.csv,Package versions for this run.,15,2,SupplementaryFigure5.R,d70cb2659a5303baab4d71c720e093a9

@@ -1,0 +1,9 @@
+note
+These files contain the numerical values and annotations used by the figure script.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+All panels a-e are computational. There is no schematic panel in Figure 4.
+"Panel d shows the two permutation-filtered sets, with count labels and set totals."
+"TCR-peptide keys in panel d use productive paired junction DNA plus peptide; donor, HLA and V genes are not part of this key."
+"The bulk evaluation counts donor-pMHC responses, not experimentally validated individual TCR-pMHC pairs."

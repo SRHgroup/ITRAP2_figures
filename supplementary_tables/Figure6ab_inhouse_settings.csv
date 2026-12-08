@@ -1,0 +1,17 @@
+parameter,value
+seed,100
+RNGkind,Mersenne-Twister/Inversion/Rejection
+legacy_external_scores_length,0
+legacy_external_guard_gt25,FALSE
+rosner_alpha,0.001
+rosner_params,remove_topx
+remove_for_params,2
+rosner_pval_dist_default,"""t"""
+pseudobulk_FUN_default,median
+original_features,100
+selected_clones,1952
+selected_reference_rows,2759
+baseline_unique_sequence_pairs,2759
+confidence_filter_applied,FALSE
+histogram_excluded_early_failures,24
+histogram_excluded_rosner_errors,832

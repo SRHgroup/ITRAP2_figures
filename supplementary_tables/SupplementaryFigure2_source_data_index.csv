@@ -1,0 +1,14 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+2,a,SupplementaryFigure2a_scaling_parameters.csv,"Whole-in-house means and SDs by displayed outlier-removal iteration, with explicit heatmap order.",1200,7,SupplementaryFigure2.R,cf294135218a1066fd292e062adc4b1a
+2,a,SupplementaryFigure2a_entropy_annotation.csv,Saved in-house entropy scores aligned to panel-a heatmap rows.,100,4,SupplementaryFigure2.R,fe10afcd161c33d6545ca745f4589898
+2,b,SupplementaryFigure2b_entropy_values.csv,Entropy returned by the ITRAP2 helper for all pMHCs/layers; displayed marks the plotted HLA groups.,450,10,SupplementaryFigure2.R,db010fffa3ae2fba9c9284fa9965e769
+2,b,SupplementaryFigure2b_clone_sampling.csv,"Sampled clone sequence, seeds and final-clone indicator for the entropy calculation.",1308,7,SupplementaryFigure2.R,09071ad1f36638f6c1d621e03fd22054
+2,c,SupplementaryFigure2c_GEM_trajectories.csv,"Per-GEM raw/scaled/smoothed values for each displayed iteration, using BC390 scaling parameters and explicit smoothing settings.",684,9,SupplementaryFigure2.R,e9e4ead3658f88f39af04a42246aef63
+2,c,SupplementaryFigure2c_overlap_counts.csv,"Point sizes are the number of GEMs sharing the same iteration, state and value.",360,4,SupplementaryFigure2.R,2fb499382e5b6a9416c7cff4680702c8
+2,"c,d",SupplementaryFigure2cd_scaling_parameters.csv,BC390 per-feature mean/SD and actual last-nonzero replacements used in each displayed iteration.,600,9,SupplementaryFigure2.R,642a1778413fc2c37bf84c7db7163e72
+2,"c,d",SupplementaryFigure2cd_all_scaling_iterations.csv,"Complete donor-level parameter sequence, including undisplayed iterations supplying last-nonzero fallback values.",1600,6,SupplementaryFigure2.R,31e8e559996e79c06e1cda8590ee3a6a
+2,d,SupplementaryFigure2d_heatmap_values.csv,Exact unclipped plotted values for raw and six donor-scaled heatmaps; row/column indices preserve display order.,74088,8,SupplementaryFigure2.R,2eaee0d536a335ca3befc3534d18f94b
+2,d,SupplementaryFigure2d_GEM_annotations.csv,"Heatmap GEM order, donor, saved clone and pMHC classifications; categorical colours are display-only.",441,6,SupplementaryFigure2.R,d2c12319e48ac78149505d027adab705
+2,d,SupplementaryFigure2d_row_order.csv,Top-to-bottom pMHC order used for every panel-d heatmap.,24,3,SupplementaryFigure2.R,57d22ed6f948a95884a7b0fe94ade46e
+2,all,SupplementaryFigure2_input_files.csv,Read-only saved input files and their MD5 identifiers.,2,3,SupplementaryFigure2.R,dcea0a3bff92c8c61f43603e5522796b
+2,all,SupplementaryFigure2_settings.csv,"Scaling, smoothing, sampling and display parameters.",13,2,SupplementaryFigure2.R,b08ced0c02d5c6795f150a98eb8514d0

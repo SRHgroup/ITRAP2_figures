@@ -1,0 +1,18 @@
+note
+These files contain the numerical values and annotations used by the figure script.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Figure5a is an external schematic and has no numerical source-data table.
+The final validation summary covers the full labelled staining cohort; the figure follows the original intersection with stored eligible ITRAP2 assignments. Missing pair metrics are not imputed.
+Summary structural scores are retained as supplied decimal text to preserve precision. Both af_confidence and ipsae_d0dom are included; the main figure uses AF confidence.
+ITRAP2_TCR-PMHC_validation.csv supplies the original staining records and structural scores; source record-order columns preserve replicates and unmatched score records.
+Only yes/no labels contribute TP/FP/FN and performance denominators. Unresolved pairs still contribute observed cutoff candidates and the original minimum 20% retained-pair rule.
+"The same tested cohort selects and describes thresholds. These are exploratory in-sample operating points, not independently validated predictive performance."
+"P-values pass at <= cutoff; other metrics pass at >= cutoff. Tied maximum F2 values use the first cutoff in ascending order, as in the source script."
+The source F2 definition returns NA when precision/recall are undefined or both zero; this behavior is preserved in the threshold table.
+Clone size remains in the six-metric numerical analysis but is not one of the five displayed main-figure curves.
+Figure5b displays tested pairs overlapping the stored eligible ITRAP2 assignments.
+The any-positive-replicate black-frame rule is display-specific and separate from the conservative resolved status used for calibration/scatter panels.
+Raw UMI colour anchors are 0/4/10; auto legend ticks can be 0/5/10. Values are not clipped in the source table.
+"Clone colours repeat every nine displayed clones; donor colours are fixed. Native raster quality 4 affects only rendering, not source values or vector frames."

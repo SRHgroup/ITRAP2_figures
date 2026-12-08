@@ -1,0 +1,14 @@
+note
+These files contain the numerical values and annotations used by the figure script.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Figure3 is the permutation figure. Panel b is a BioRender schematic with no numerical observations.
+A/C group cells by saved clone membership and display their stored per-GEM predictions and p-values.
+A/C display the same 20 manuscript rows and exact GEM order. The full current saved-label union has 49 features; the remaining rows are not plotted.
+"A frames require saved within-clone p<.01. C adds saved permutation p<.05 AND tightens within-clone p to<.001, so C is not a permutation-only contrast."
+A/C supporting fractions quantify the proportion of clone members with a passing saved assignment.
+D displays the saved smoothed layer but calculates permutations from the saved scaled layer; concordance retains the original tie/exclude-top-feature rules.
+"Permutation statistics use all-GEM observed stability, 1000 draws, seed 100 and no multiplicity adjustment."
+"D uses all-GEM observed stability, no multiplicity adjustment, 1000 draws and seed 100."
+"Every matrix entry is exported, including zeros. Missing table values are not evidence of absent biological response."

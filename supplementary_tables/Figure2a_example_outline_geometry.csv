@@ -1,0 +1,7 @@
+layer,state,clone_id,clone_order,stored_clone_size,x_center_npc,width_npc,y_center_npc,height_npc,drawn_in
+counts,Raw,17_2720,1,69,0.0782312925170068,0.1564625850340136,0.5,1,heatmap_body_and_clone_id_annotation
+counts,Raw,3487_2473,4,38,0.4036281179138322,0.08616780045351474,0.5,1,heatmap_body_and_clone_id_annotation
+data,Scaled,17_2720,1,69,0.0782312925170068,0.1564625850340136,0.5,1,heatmap_body_and_clone_id_annotation
+data,Scaled,3487_2473,4,38,0.4036281179138322,0.08616780045351474,0.5,1,heatmap_body_and_clone_id_annotation
+scale.data,Smoothed,17_2720,1,69,0.0782312925170068,0.1564625850340136,0.5,1,heatmap_body_and_clone_id_annotation
+scale.data,Smoothed,3487_2473,4,38,0.4036281179138322,0.08616780045351474,0.5,1,heatmap_body_and_clone_id_annotation

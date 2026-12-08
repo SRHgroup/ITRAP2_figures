@@ -1,0 +1,21 @@
+setting,value
+structural_metric,af_confidence
+F_beta,2
+minimum_retained_fraction,0.2
+metrics_calibrated,pMHC_pvalues; pMHC_deltas; pMHC_scaled_umis; clone_size; pMHC_wclone_pvalues; af_confidence
+metrics_displayed,pMHC_pvalues; pMHC_deltas; pMHC_scaled_umis; pMHC_wclone_pvalues; af_confidence
+pvalue_plot_pseudocount,1e-06
+pvalue_display_transform,-log10(p + 1e-6); raw p-values determine thresholds and labels
+pvalue_comparison,<=
+other_metric_comparison,>=
+cutoff_grid,"ascending unique observed finite scores, including Unresolved pairs"
+tie_rule,first maximum F2 in ascending cutoff order
+finite_cohort,separate finite-score cohort per metric
+unresolved_role,"included in cutoff grid/selection rate, excluded from TP/FP/FN and performance denominators"
+structural_replicates,maximum available score per TCR_pMHC
+contradictory_yes_no,Unresolved
+yes_plus_unresolved,yes
+no_plus_unresolved,Unresolved
+optimization_validation,descriptive on the same tested cohort; no independent holdout
+d_selection,finite delta and AF confidence; full delta range; no y cropping
+text_repel_seed,1

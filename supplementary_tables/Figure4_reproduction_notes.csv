@@ -1,0 +1,6 @@
+panel,detail
+a,118 observations; Pearson annotation uses responses with bulk estimated count > 2.
+b,Bulk frequencies grouped by detection in the saved single-cell assignments.
+c,Raw sparse counts use the first GEM; dense transformed layers use clone means.
+d,Overlap between Rosner+Permutation and Extreme+Permutation assignments.
+e,Rosner uses panel-d assignments; permutation and confidence use the saved ones metrics.

@@ -1,0 +1,13 @@
+note
+These files contain the numerical values and annotations used by the figure script.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Input: input_data/saved_objects/ones.Rds; MD5 12c3d7fd7e558663cf494918951b8fba.
+Panels a-c use the in-house dataset.
+Panel a frames are display-only Rosner/BH classifications. All 100 features enter the saved first-GEM/mean pseudobulk calculation; 24 are displayed. Existing saved specificity assignments are not changed.
+"Panel a green-frame coordinates use actual displayed GEM positions; dashed black outlines retain the plot's stored-clone-size calculation. npc coordinates range from 0 to 1, with y measured from the bottom."
+"Panel b has GEM trajectories and overlapping-count-sized points, with no boxplot. Point-layer rows retain repeated overlapping points; overlap_counts contains one row per state/value group."
+"Panel c heatmap and distribution values are identical measurements. geom_jitter adds cosmetic display offsets; exported source values exclude those offsets. Plot seeds are 101, 102 and 103 for Raw, Scaled and Smoothed."
+"Panel c npos uses values >2. Its concordance uses the source z_score_c=1.2, fraction_c=0.5 and exclude_top_pmhc=TRUE; returned values are exported directly. No p-values are displayed in c."
+"The footer obtains panel-a matrices from the same plotting helper without drawing again; it restores the RNG state. All CSVs are checked after writing, and the input object file MD5 is checked unchanged."

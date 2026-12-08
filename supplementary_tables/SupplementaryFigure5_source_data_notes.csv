@@ -1,0 +1,15 @@
+note
+These files contain the numerical data used to plot this supplementary figure.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+"Method-comparison and TCR-similarity inputs are supplied in supplementary_tables; paths, delimiters and checksums are recorded in tenx_comparison_input_manifest.csv."
+Panel a uses supplied TCR sequence-similarity values. The similarity calculation is upstream of this plotting script; the complete input table is exported.
+TCR similarity delta is distinct from pMHC signal separation. The right-hand bar baseline is the observed minimum similarity delta; unshifted values and display coordinates are exported.
+Panel a counts ICON/ITRAP1 assignments and ITRAP2 HLA-matched records with permutation p<0.01 and rank 1. These counts can differ from n_clones in the separately supplied similarity table.
+Panel b uses full_tcr_old and clone_size_old fields for comparison keys and the >=3 GEM filter. Pairwise and three-way intersections use the union across all three methods as denominator.
+Panel c uses clone_id and paired-CDR3 membership with saved per-GEM assignments and p-values. External method flags require matching peptide and paired-CDR3 identity.
+Filtered panel c uses within-clone p<0.001 and permutation p<0.05. Source tables also provide per-GEM flags for a within-clone cutoff of 0.01.
+"Panel c is capped at 10000 GEMs with seed 123, then ordered by clone-group method flags and clone_id. Matrix and GEM-order tables specify the displayed cells."
+An empty three-method union is displayed as 0 and identified by unique_pairs=0 and empty_union=TRUE.
+"Entropy is read from the saved object. Method overlap measures assignment agreement, not experimental validation."

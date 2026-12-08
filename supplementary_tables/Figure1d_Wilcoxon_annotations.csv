@@ -1,0 +1,5 @@
+group_1,group_2,n_1,n_2,statistic_W,p_value,displayed_annotation,method,alternative,p_adjustment
+1,2-10,8668,649,2543669.5,3.886768091027136e-5,***,Wilcoxon rank sum test with continuity correction,two.sided,none
+2-10,10-30,649,574,177441,0.15049438285199085,NS.,Wilcoxon rank sum test with continuity correction,two.sided,none
+10-30,30-50,574,138,40939.5,0.5370161713486329,NS.,Wilcoxon rank sum test with continuity correction,two.sided,none
+30-50,>50,138,276,17712,0.24411265821808167,NS.,Wilcoxon rank sum test with continuity correction,two.sided,none

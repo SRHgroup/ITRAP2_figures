@@ -1,0 +1,16 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+2,a,Figure2a_heatmap_values.csv,Exact saved-layer values in the installed heatmap helper's display order; no clipping or rounding.,31752,9,Figure2.R,709d9bd6f6ecef3d516994e938fb461e
+2,a,Figure2a_GEM_order.csv,"Left-to-right GEM/clone order, original object position and stored versus displayed clone sizes.",441,8,Figure2.R,0756875881575d1b4a06365091b7277c
+2,a,Figure2a_row_order.csv,Top-to-bottom displayed pMHC order.,24,3,Figure2.R,57d22ed6f948a95884a7b0fe94ade46e
+2,a,Figure2a_frame_pseudobulk_input.csv,All 100-feature pseudobulk inputs to the existing green-frame Rosner calculation; sparse counts use the helper's first-GEM behaviour.,6900,9,Figure2.R,58c0c3124ec8457ad3839258b37ac034
+2,a,Figure2a_green_frame_assignments.csv,Existing Rosner/BH-selected labels and exact green-frame geometry; displayed_frame distinguishes labels outside the 24 shown rows.,100,15,Figure2.R,408c99521cb6186b005c23074ec6e663
+2,a,Figure2a_clone_display_labels.csv,"Display-only clone classifications, including Negative clones; saved object assignments are unchanged.",69,5,Figure2.R,0d12d7b78b98e3457be0bc6a1738da26
+2,a,Figure2a_example_outline_geometry.csv,"Dashed black example outlines, using the script's stored-clone-size geometry in both the heatmap and top annotation.",6,10,Figure2.R,b3912c2440f68fce2d43e85442a1fc12
+2,a,Figure2a_colour_breaks.csv,Heatmap colour interpolation anchors; source values remain unclipped.,9,5,Figure2.R,66449517e3a4a59ff40fa6ce727a60ab
+2,b,Figure2b_GEM_trajectories.csv,"Every observed GEM value across the three saved layers, with example identity and trajectory index.",642,11,Figure2.R,d99ec8cb0340556710c6b778ee034517
+2,b,Figure2b_point_layer.csv,Actual geom_point input and built x/y/size; overlapping GEM points are repeated as in the plot.,642,15,Figure2.R,23f3816112ee789dd60c5798c2dc002c
+2,b,Figure2b_overlap_counts.csv,"Unique example/state/value groups and their overlapping-GEM counts, which determine point size.",374,9,Figure2.R,c7c43d530cf90c3e2645e1824654e5d3
+2,c,Figure2c_heatmap_and_distribution_values.csv,Exact values shared by the heatmaps and per-GEM distributions; display jitter is cosmetic and is not added to measurements.,3192,10,Figure2.R,545e8483d75b83d55093301adab74973
+2,c,Figure2c_row_annotations_and_concordance.csv,"Top-to-bottom row order, raw-sum inclusion values, exact npos labels and actual helper-returned plotted concordance.",84,16,Figure2.R,b9a7f2520653932feb2e669cf9b98772
+2,c,Figure2c_GEM_order.csv,Left-to-right GEM order for the same 38-GEM clonotype in all layers.,38,5,Figure2.R,7f99a2e865f166f6e387fa75ffd1bb22
+2,c,Figure2c_feature_selection.csv,"All raw feature sums and the strict >10 inclusion rule, including excluded rows.",100,5,Figure2.R,d9b432fc38250a96d583519a5fa17622

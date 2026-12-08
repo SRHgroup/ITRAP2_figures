@@ -1,0 +1,34 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+4,"a,b,d,e",SupplementaryFigure4_comparison_pairs.csv,Comparison sets with panel-specific input recipes. Pair key is beta_CDR3_alpha_CDR3_peptide.,87269,7,SupplementaryFigure4.R,ed810b4d8d0b16aa75628e168c040d21
+4,a-e,SupplementaryFigure4_external_methods_input.csv,ICON/ITRAP1 paired-CDR3 inputs with clone-size mapping.,10457,7,SupplementaryFigure4.R,a2752323ff49435e3de43e396e4367e8
+4,"a,b",SupplementaryFigure4_historical_itrap2_metrics.csv,"Supplied ITRAP2 comparison input, including thresholds, HLA matches and clone sizes.",44165,12,SupplementaryFigure4.R,f8694a0adaad805d379d937c4bfc44a6
+4,a-e,SupplementaryFigure4_saved_assignment_metrics.csv,"Saved assignment records, sequence keys and assignment metrics.",75086,17,SupplementaryFigure4.R,329ae8eeaae47e7ce0c0970a5e7ea962
+4,a-e,SupplementaryFigure4_GEM_clone_mapping.csv,Saved per-GEM sequence and clone-identity fields used by the panel-specific joins.,208589,9,SupplementaryFigure4.R,8d4e80b389e3c2ac259ec2c99f40f0fc
+4,a,SupplementaryFigure4_a_Venn_membership.csv,"Explicit membership of every Venn set, including panel-specific assignment recipe.",28940,7,SupplementaryFigure4.R,f8b046689a5f5ff528e559b7406a6573
+4,a,SupplementaryFigure4_a_Venn_regions.csv,"Calculated disjoint-region counts, union denominator and percentages.",19,6,SupplementaryFigure4.R,f21d8387f8e9e421c27a615fd9c726bf
+4,b,SupplementaryFigure4_b_Venn_membership.csv,"Explicit membership of every Venn set, including panel-specific assignment recipe.",3171,7,SupplementaryFigure4.R,824dd91b9302cf84dbc8bb5396b5e0fd
+4,b,SupplementaryFigure4_b_Venn_regions.csv,"Calculated disjoint-region counts, union denominator and percentages.",18,6,SupplementaryFigure4.R,4b0acc100fd0e3c87a9c249548d7461b
+4,c,SupplementaryFigure4_c_ds1_raw_values.csv,Raw UMI counts for all displayed GEMs; columns are pMHCs.,15042,15,SupplementaryFigure4.R,5885c8f0ef8ef737cf674ac476408895
+4,c,SupplementaryFigure4_c_ds1_GEM_order.csv,"Heatmap GEM order, selected current clones >5 GEMs; fixed seed 123 cap16000 if needed.",15042,6,SupplementaryFigure4.R,4843064a8b68919031fe4939d34385a7
+4,c,SupplementaryFigure4_c_ds1_ICON_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,154,7,SupplementaryFigure4.R,d323939593f0abfb72deeeca524546d9
+4,c,SupplementaryFigure4_c_ds1_ITRAP1_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,228,7,SupplementaryFigure4.R,7fdab3775dc568842c5f5fd6870e4ebd
+4,c,SupplementaryFigure4_c_ds1_ITRAP2_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,99,7,SupplementaryFigure4.R,c004df9f2b384006cafbff3424f20518
+4,c,SupplementaryFigure4_c_ds2_raw_values.csv,Raw UMI counts for all displayed GEMs; columns are pMHCs.,16000,15,SupplementaryFigure4.R,7ac334fd3084ac27effd872b55b2629b
+4,c,SupplementaryFigure4_c_ds2_GEM_order.csv,"Heatmap GEM order, selected current clones >5 GEMs; fixed seed 123 cap16000 if needed.",16000,6,SupplementaryFigure4.R,b0515300e9ec83a75ea629584cbed2c7
+4,c,SupplementaryFigure4_c_ds2_ICON_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,396,7,SupplementaryFigure4.R,3165e27fde81f4afefe72e62528b8b8f
+4,c,SupplementaryFigure4_c_ds2_ITRAP1_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,366,7,SupplementaryFigure4.R,d732f71a23a2a8c8b448747687f9d180
+4,c,SupplementaryFigure4_c_ds2_ITRAP2_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,397,7,SupplementaryFigure4.R,ce666d38909056004c867971671d6b9b
+4,c,SupplementaryFigure4_c_ds4_raw_values.csv,Raw UMI counts for all displayed GEMs; columns are pMHCs.,9980,15,SupplementaryFigure4.R,0b65dc275791888bb7f30902ac00b9e1
+4,c,SupplementaryFigure4_c_ds4_GEM_order.csv,"Heatmap GEM order, selected current clones >5 GEMs; fixed seed 123 cap16000 if needed.",9980,6,SupplementaryFigure4.R,d33c62be8df50b0f307b1844c999b603
+4,c,SupplementaryFigure4_c_ds4_ICON_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,51,7,SupplementaryFigure4.R,0fa05026c2d7cf98e74cc9fe71b43394
+4,c,SupplementaryFigure4_c_ds4_ITRAP1_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,109,7,SupplementaryFigure4.R,5160e49310884be553204933a7e4e6b8
+4,c,SupplementaryFigure4_c_ds4_ITRAP2_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,7,7,SupplementaryFigure4.R,b43fbcf221b5fc7f0382a81640c1ec98
+4,c,SupplementaryFigure4_c_ds3_raw_values.csv,Raw UMI counts for all displayed GEMs; columns are pMHCs.,16000,15,SupplementaryFigure4.R,306e7b4ce9306b030ce9b17b845b7d20
+4,c,SupplementaryFigure4_c_ds3_GEM_order.csv,"Heatmap GEM order, selected current clones >5 GEMs; fixed seed 123 cap16000 if needed.",16000,6,SupplementaryFigure4.R,ae1cd199bfea283eae6690d397c58601
+4,c,SupplementaryFigure4_c_ds3_ICON_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,97,7,SupplementaryFigure4.R,f4d2799977c30ea22a41118afdc9b430
+4,c,SupplementaryFigure4_c_ds3_ITRAP1_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,14,7,SupplementaryFigure4.R,c636e40f169e4a4d9efb1fce88c87c29
+4,c,SupplementaryFigure4_c_ds3_ITRAP2_frames.csv,Green assignment frames calculated from selected method and current displayed clone coordinates.,44,7,SupplementaryFigure4.R,a7dc4e5af4b37a331e48485ecea18c85
+4,d,SupplementaryFigure4_d_overlap_values.csv,"Pairwise and three-way intersections, three-method union denominator and saved entropy; >=3 GEMs.",200,8,SupplementaryFigure4.R,429f502d0d9a5dcb50fe3f1dfac60606
+4,e,SupplementaryFigure4_e_overlap_values.csv,Same calculation as d with all clone sizes.,200,8,SupplementaryFigure4.R,dfb282cc5ce9ef75acbfb6e33f5c3654
+4,all,SupplementaryFigure4_inputs.csv,Inputs and MD5 hashes.,5,3,SupplementaryFigure4.R,17f4c896f45e78c68c7893cbba26c563
+4,all,SupplementaryFigure4_package_versions.csv,Package versions for this run.,15,2,SupplementaryFigure4.R,d70cb2659a5303baab4d71c720e093a9

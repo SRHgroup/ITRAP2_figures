@@ -1,0 +1,14 @@
+package,version
+Seurat,4.4.0
+SeuratObject,5.0.1
+ITRAP2,0.1.0
+dplyr,1.1.3
+tidyr,1.3.1
+tibble,3.2.1
+ggplot2,3.5.1
+ComplexHeatmap,2.18.0
+circlize,0.4.16
+cowplot,1.1.3
+patchwork,1.3.0
+Matrix,1.6.5
+scales,1.3.0

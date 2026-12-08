@@ -1,0 +1,6 @@
+input,path,md5
+tenx,/net/kvasir/pool/projects1/pmhc_denoise/itrap_dataset/10x_Dataset_NOGEX_.Rds,3df68216d0c234258a43316413e8cc0a
+icon,/net/kvasir/pool/projects1/pmhc_denoise/scripts/Figures/figures_repo/supplementary_tables/tenx_ICON_comparison_input.csv,a1cc7b9a309bfa304189dbed6658e891
+itrap,/net/kvasir/pool/projects1/pmhc_denoise/scripts/Figures/figures_repo/supplementary_tables/tenx_ITRAP1_comparison_input.csv,e73d24b1045dd506dc35afb857782854
+historical_itrap2,/net/kvasir/pool/projects1/pmhc_denoise/scripts/Figures/figures_repo/supplementary_tables/tenx_ITRAP2_historical_comparison_input.tsv,bb8d0a7b05c467298cd694aeed091a8d
+annotation,/net/kvasir/pool/projects1/pmhc_denoise/scripts/Figures/figures_repo/supplementary_tables/tenx_pmhc_annotation.csv,730da0208102ad9602f26ebde51f7547

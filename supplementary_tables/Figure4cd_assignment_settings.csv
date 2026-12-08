@@ -1,0 +1,4 @@
+panel,method,min_clone_size,aggregation,alpha,remove_for_params,pvalue_distribution,within_clone_BH,permutation_seed,n_permutations,permutation_threshold,stability_reference
+c,Rosner,4,first GEM for sparse counts; mean for dense layers,0.001,2,t,FALSE,100,1000,0.05,all_gems
+d,Rosner,4,first GEM for sparse counts; mean for dense layers,0.001,3,normal,TRUE,100,1000,0.05,all_gems
+d,Extreme,4,first GEM for sparse counts; mean for dense layers,0.01,__MISSING__,Gumbel,TRUE,100,1000,0.05,all_gems

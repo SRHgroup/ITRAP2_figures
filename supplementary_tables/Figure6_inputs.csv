@@ -1,0 +1,5 @@
+input,path,md5
+ones,./1OS_dataset/ones.Rds,12c3d7fd7e558663cf494918951b8fba
+validation_summary,./scripts/Figures/figures_repo/supplementary_tables/Figure5_validation_summary.csv,7d63f1f35880e86bf5a5a6f5a27870dc
+validation_cohort,./scripts/Figures/figures_repo/supplementary_tables/Figure5_pair_cohort.csv,2b5bb0bb1a9f4dfa7fb7ec2d095dc725
+validation,./input_data/experimental/ITRAP2_TCR-PMHC_validation.csv,621a22623aa01fa10b6a69b393cf21ee

@@ -1,0 +1,3 @@
+input,path,md5
+ones,./input_data/saved_objects/ones.Rds,12c3d7fd7e558663cf494918951b8fba
+bulk_validation,./input_data/experimental/ITRAP2_bulk_validation.csv,5a1e0d1c21999b6c955499cb16c2517f

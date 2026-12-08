@@ -1,0 +1,11 @@
+note
+These files contain the numerical data used to plot this supplementary figure.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+"Panel a=ds1, b=ds2, c=BC360 and d=BC311."
+Selection: stored clone_size>5; descending size with ties in saved metadata order. All annotated pMHCs with nonmissing sequence are displayed.
+"Displays with more than 16,000 eligible GEMs are sampled without replacement with seed 123, then ordered by clone. Eligible and displayed GEMs are both exported."
+Frames show a passing saved assignment among clone members. Supporting GEM counts and fractions are exported.
+Smoothed frames require permutation p<0.05 plus within-clone p<0.001 for 10x or p<0.2 for in-house.
+"Raw colour breaks are 0,5,10; smoothed breaks are -5,0,10. Values outside those display limits remain untruncated in the CSVs."

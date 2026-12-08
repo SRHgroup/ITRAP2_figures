@@ -1,0 +1,35 @@
+figure,panel,filename,description,rows,columns,generated_by,md5
+1,a,SupplementaryFigure1a_values.csv,"All matrix entries, including zeros; row_index and gem_index join the row and GEM order tables.",752100,4,SupplementaryFigure1.R,f64590ba78a34c65b743d8ab31cc7b52
+1,a,SupplementaryFigure1a_rows.csv,"Displayed pMHC rows in saved annotation order, with assay barcode and biological annotations.",50,7,SupplementaryFigure1.R,9919af1560d40854a422d00f93be1082
+1,a,SupplementaryFigure1a_gems.csv,"Displayed GEM order, clone membership and saved metadata flags.",15042,7,SupplementaryFigure1.R,e13b0f143c824da14943e36209f8be09
+1,a,SupplementaryFigure1a_clones.csv,"Clone order, stored size, full donor membership, sampled display membership, inclusive column bounds and colours.",324,7,SupplementaryFigure1.R,82e898807436ae02e023ef4a40eadfaf
+1,a,SupplementaryFigure1a_saved_assignments.csv,"Saved per-GEM assignments and p-values for all eligible clone members, with explicit pass/fail status.",22964,6,SupplementaryFigure1.R,64d9f3b25327dbc6a656b5b5218ddadf
+1,a,SupplementaryFigure1a_assignment_frames.csv,Green frames: clone bounds and counts/fractions of members with passing saved assignments.,173,11,SupplementaryFigure1.R,4ebcaffc15a2957705b34c51dc9216ac
+1,a,SupplementaryFigure1a_eligible_gems.csv,"All eligible donor GEMs before the 16,000-GEM display cap, with displayed flags.",15042,7,SupplementaryFigure1.R,d3f30924456d1006501d10a26dde9244
+1,a,SupplementaryFigure1a_settings.csv,"Donor, layers, filters, ordering and fixed display-sampling settings.",14,2,SupplementaryFigure1.R,057046dfdeebdd1361c2149a5be42ad0
+1,b,SupplementaryFigure1b_values.csv,"All matrix entries, including zeros; row_index and gem_index join the row and GEM order tables.",800000,4,SupplementaryFigure1.R,f8b4df0072f25263a80da626c189efba
+1,b,SupplementaryFigure1b_rows.csv,"Displayed pMHC rows in saved annotation order, with assay barcode and biological annotations.",50,7,SupplementaryFigure1.R,9919af1560d40854a422d00f93be1082
+1,b,SupplementaryFigure1b_gems.csv,"Displayed GEM order, clone membership and saved metadata flags.",16000,7,SupplementaryFigure1.R,3a1c5c4843ae32d615fa492a5805f5b3
+1,b,SupplementaryFigure1b_clones.csv,"Clone order, stored size, full donor membership, sampled display membership, inclusive column bounds and colours.",1083,7,SupplementaryFigure1.R,af20f18b3523c27cf472301aacd4610c
+1,b,SupplementaryFigure1b_saved_assignments.csv,"Saved per-GEM assignments and p-values for all eligible clone members, with explicit pass/fail status.",74321,6,SupplementaryFigure1.R,da621a7c65e10d9d5ff6afe1e70f3f1b
+1,b,SupplementaryFigure1b_assignment_frames.csv,Green frames: clone bounds and counts/fractions of members with passing saved assignments.,612,11,SupplementaryFigure1.R,38673d343667171dc206876a4733e143
+1,b,SupplementaryFigure1b_eligible_gems.csv,"All eligible donor GEMs before the 16,000-GEM display cap, with displayed flags.",54083,7,SupplementaryFigure1.R,86a4fbd94088035ed0b01eaaaeaaa1f2
+1,b,SupplementaryFigure1b_settings.csv,"Donor, layers, filters, ordering and fixed display-sampling settings.",14,2,SupplementaryFigure1.R,55d2bc1cad307328403d7a4b95bc5385
+1,c,SupplementaryFigure1c_values.csv,"All matrix entries, including zeros; row_index and gem_index join the row and GEM order tables.",20500,4,SupplementaryFigure1.R,253ca098bd68734b3ab1d383330b3df0
+1,c,SupplementaryFigure1c_rows.csv,"Displayed pMHC rows in saved annotation order, with assay barcode and biological annotations.",100,7,SupplementaryFigure1.R,347b741a3e6d72caa777d0d6d37f35df
+1,c,SupplementaryFigure1c_gems.csv,"Displayed GEM order, clone membership and saved metadata flags.",205,5,SupplementaryFigure1.R,aca80eaaf996eca801c51cd928a3099e
+1,c,SupplementaryFigure1c_clones.csv,"Clone order, stored size, full donor membership, sampled display membership, inclusive column bounds and colours.",17,7,SupplementaryFigure1.R,7ebad4997b2195fad5e6aaab0a00df58
+1,c,SupplementaryFigure1c_saved_assignments.csv,"Saved per-GEM assignments and p-values for all eligible clone members, with explicit pass/fail status.",243,6,SupplementaryFigure1.R,8da16453cbca4a783bb49e01b6c3f1e9
+1,c,SupplementaryFigure1c_assignment_frames.csv,Green frames: clone bounds and counts/fractions of members with passing saved assignments.,11,11,SupplementaryFigure1.R,9e6970487ee9e2b1508a781be375d56d
+1,c,SupplementaryFigure1c_eligible_gems.csv,"All eligible donor GEMs before the 16,000-GEM display cap, with displayed flags.",205,5,SupplementaryFigure1.R,8c7aeb691266ccf69354e853ca8342f6
+1,c,SupplementaryFigure1c_settings.csv,"Donor, layers, filters, ordering and fixed display-sampling settings.",14,2,SupplementaryFigure1.R,68f77eeb6829d873baec6c86465004f2
+1,d,SupplementaryFigure1d_values.csv,"All matrix entries, including zeros; row_index and gem_index join the row and GEM order tables.",28000,4,SupplementaryFigure1.R,b7417f216858e90c57825fe8ea23ef18
+1,d,SupplementaryFigure1d_rows.csv,"Displayed pMHC rows in saved annotation order, with assay barcode and biological annotations.",100,7,SupplementaryFigure1.R,347b741a3e6d72caa777d0d6d37f35df
+1,d,SupplementaryFigure1d_gems.csv,"Displayed GEM order, clone membership and saved metadata flags.",280,5,SupplementaryFigure1.R,50b5be3b70d41ba6803984e511668097
+1,d,SupplementaryFigure1d_clones.csv,"Clone order, stored size, full donor membership, sampled display membership, inclusive column bounds and colours.",23,7,SupplementaryFigure1.R,d9c8a3e7f72b90909c28e6e04ab36f41
+1,d,SupplementaryFigure1d_saved_assignments.csv,"Saved per-GEM assignments and p-values for all eligible clone members, with explicit pass/fail status.",302,6,SupplementaryFigure1.R,a8cd6070748e69a3a6fdf286caac000f
+1,d,SupplementaryFigure1d_assignment_frames.csv,Green frames: clone bounds and counts/fractions of members with passing saved assignments.,20,11,SupplementaryFigure1.R,1cef0a814e1d399a5fd200e417375f6c
+1,d,SupplementaryFigure1d_eligible_gems.csv,"All eligible donor GEMs before the 16,000-GEM display cap, with displayed flags.",280,5,SupplementaryFigure1.R,8f8d87d3e61a6e85249f0f51a0ec9c69
+1,d,SupplementaryFigure1d_settings.csv,"Donor, layers, filters, ordering and fixed display-sampling settings.",14,2,SupplementaryFigure1.R,c10e4279201eb80eaf5bcc1ee555db29
+1,"a,b,c,d",SupplementaryFigure1_inputs.csv,Input RDS paths and checksums from this run.,2,3,SupplementaryFigure1.R,9d1fb2b50a02a73021db1212cfbaa85e
+1,"a,b,c,d",SupplementaryFigure1_packages.csv,Package versions used in this run.,9,2,SupplementaryFigure1.R,5f6fb4853f3a706943fdbee589d61ad0

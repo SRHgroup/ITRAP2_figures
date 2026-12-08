@@ -1,0 +1,13 @@
+note
+These files contain the numerical data used to plot this supplementary figure.
+"Rows retain source order. For heatmaps, use the explicit row/column index and key tables to restore display order."
+__MISSING__ denotes a missing value; literal NA labels and empty character strings are retained. Import identifier columns as text using the column schema.
+Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
+Panel a estimates scaling parameters across all in-house GEMs. Panels c/d estimate them within BC390; only iterations 0-5 are displayed. All 100 pMHCs enter both scaling calculations.
+"Panel b uses score_pmhc_noise with per_clone sampling. Its returned entropy comes from the final sampled clone, not the mean over sampled clones. Sampling order and the contributing clone are exported."
+"Initial entropy seeds are 100+j for in-house and 110+j for 10x, j=1,2,3 for counts,data,scale.data. Downsample rates are 0.5 and 0.02. Seurat subset calls WhichCells(seed=1), resetting the random-number state before sampling; the three layers therefore use the same clone sequence within each dataset."
+Panel-a entropy annotations use the saved noise_score table.
+Panel c/d zero iteration-specific means or SDs are replaced with the final nonzero value from the complete donor-level parameter sequence. Exported tables identify each replacement.
+"Panel c smoothing is evaluated for the example clone with the saved cell order, clipping at the 0.85 quantile and span 1 symmetric degree 1 LOESS."
+Panel d uses the 24 selected pMHC rows and 441 ordered BC390 GEMs. The row and GEM order are exported.
+__MISSING__ represents absent values; identifiers and unrounded values are exported.

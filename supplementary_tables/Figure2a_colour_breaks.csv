@@ -1,0 +1,10 @@
+layer,state,anchor_order,value,colour
+counts,Raw,1,0,blue
+counts,Raw,2,5,white
+counts,Raw,3,10,red
+data,Scaled,1,-5,blue
+data,Scaled,2,0,white
+data,Scaled,3,10,red
+scale.data,Smoothed,1,-5,blue
+scale.data,Smoothed,2,0,white
+scale.data,Smoothed,3,10,red
