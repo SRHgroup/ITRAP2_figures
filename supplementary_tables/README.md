@@ -13,6 +13,8 @@ This folder contains experimental annotations, comparison inputs and numerical s
 
 These tables correspond to the pMHC and HLA tables in the saved objects and are read by both object-preparation scripts. Annotation columns are character strings: preserve HLA leading zeros and literal `NA` labels. Genuine missing annotation values are empty CSV fields. Dataset-specific column schemas are retained.
 
+In `tenx_pmhc_annotation.csv`, `Barcode` matches the pMHC assay rownames and `pmhc` supplies the labels used in `pMHC_classification`. This same table is stored in `tenx@misc$pmhc` and included in `tenx_inputs.zip` from [Zenodo](https://doi.org/10.5281/zenodo.24969090).
+
 ## Finding panel data
 
 Start with `FigureN_source_data_index.csv` or `SupplementaryFigureN_source_data_index.csv`. Each gives panel, filename, description, dimensions and checksum. The accompanying `_source_data_columns.csv` records column types and missing-value counts; `_source_data_notes.csv` describes calculation and display settings.
@@ -21,7 +23,7 @@ Figure source tables use `__MISSING__` for genuine missing values. Literal `NA` 
 
 | Script | Numerical panels |
 | --- | --- |
-| `Figure1.R` | b raw heatmap; c pMHC entropy; d clone entropy; e clone distribution; f raw-assignment heatmap |
+| `Figure1.R` | b raw heatmap; c pMHC entropy; d representative-GEM entropy by clone size; e clone distribution; f raw-assignment heatmap |
 | `Figure2.R` | a processing heatmaps; b cell trajectories; c clone distributions and concordance |
 | `Figure3.R` | a/c assignment heatmaps; d clone values, concordance and permutation statistics |
 | `Figure4.R` | a bulk correlation; b bulk frequencies; c processing metrics; d filtered-assignment overlap; e threshold profiles |

@@ -5,7 +5,7 @@ __MISSING__ denotes a missing value; literal NA labels and empty character strin
 Numeric values are exported without display rounding. Readback checks preserve identifiers exactly and numeric values to relative tolerance 1e-15.
 Panel a is the external BioRender schematic and has no computational source table.
 Panels b/c use the entropy values stored in the input objects.
-"Panel d entropy describes the frozen first representative GEM, not all cells of a clone. Saved clone sizes are used; unassigned and duplicate representatives are excluded."
+"Panel d includes every nonmissing TCR clone ID and uses its first GEM in the saved object column order. Entropy is calculated from that cell, not a clone mean; saved clone sizes are checked against the cell metadata."
 "Panel d boxplots/tests apply y limits 0 to 2.2, use two-sided default Wilcoxon tests, and do not adjust the four comparisons."
 "Panel e is computational, not a schematic. Its raw values are shared by the heatmap and strip plot; displayed jitter is not a measurement."
 "Panel f uses the first GEM per clone as the sparse Rosner input and retains score/p-value pairing. Exported p-values are selected BH-adjusted values, not the full set of candidate tests."

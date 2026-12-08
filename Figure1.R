@@ -8,8 +8,11 @@
 #   source("Figure1.R")
 # The script prints each computational panel in RStudio. 
 # For a batch run, open an explicit graphics device before sourcing this script.
-# Figure1d_reference.rds supplies the representative GEMs and 50 pMHC features
-# used in panel d. One retained representative is plotted per clone.
+# Panel d uses the first GEM of every nonmissing TCR clone ID in tenx.
+# Its pMHC features, clone identities and clone sizes come from that object.
+# tenx@misc$pmhc maps Barcode (assay rowname) to pmhc (assignment label).
+# That table is also supplementary_tables/tenx_pmhc_annotation.csv, included
+# in tenx_inputs.zip at the Zenodo DOI above. No extra input is needed here.
 # ITRAP2_FIGURE1_TENX optionally selects another saved tenx input.
 # Verified environment: R 4.3.1; ITRAP2 0.1.0; Seurat 4.4.0;
 # SeuratObject 5.0.1; ComplexHeatmap 2.18.0; ggplot2 3.5.1.
@@ -108,51 +111,20 @@ fig1c <- patchwork::wrap_plots(
 print(fig1c)
 
 ## d: Representative-cell entropy by clone size ##
-# Calculate raw-count entropy for the representative GEMs listed in the reference.
-# Each value describes one cell across 50 pMHC features, not a clone mean.
-# Retain the earliest listed representative for each nonmissing clone ID and
-# attach the clone size stored in tenx.
-# expected_entropy is checked only as a reference, not used as the plotted data.
-
-figure1d_reference <- readRDS(file.path(
-  project_root, "Figure1d_reference.rds"
-))
-fig1d_clone_ids <- as.character(figure1d_reference$clone_ids)
-fig1d_feature_ids <- as.character(figure1d_reference$feature_ids)
-fig1d_expected <- figure1d_reference$expected_entropy
-
-stopifnot(length(fig1d_clone_ids) == 10618L,
-          length(fig1d_feature_ids) == 50L,
-          !anyNA(fig1d_clone_ids), !anyNA(fig1d_feature_ids),
-          !anyDuplicated(fig1d_clone_ids), !anyDuplicated(fig1d_feature_ids),
-          is.numeric(fig1d_expected),
-          length(fig1d_expected) == length(fig1d_clone_ids))
-if (!is.null(names(fig1d_expected))) {
-  stopifnot(!anyDuplicated(names(fig1d_expected)),
-            setequal(names(fig1d_expected), fig1d_clone_ids))
-  fig1d_expected <- fig1d_expected[fig1d_clone_ids]
-}
-stopifnot(all(is.finite(fig1d_expected)))
-
+# Use every nonmissing TCR clone ID, with one representative GEM per clone.
+# The first GEM in the saved object's column order is selected deterministically.
+# Entropy describes that cell across the pMHC panel, not the clone mean.
 fig1d_raw <- SeuratObject::GetAssayData(tenx, assay = "pMHC", layer = "counts")
+fig1d_cell_clone_ids <- as.character(tenx$clone_id)
+fig1d_first_cell <- which(!is.na(fig1d_cell_clone_ids) &
+                          !duplicated(fig1d_cell_clone_ids))
+fig1d_clone_ids <- fig1d_cell_clone_ids[fig1d_first_cell]
+fig1d_feature_ids <- rownames(fig1d_raw)
 stopifnot(identical(colnames(fig1d_raw), rownames(tenx@meta.data)),
-          setequal(rownames(fig1d_raw), fig1d_feature_ids))
-fig1d_uses_corrected_clones <- all(c("clone_id_old", "clone_size_old") %in%
-                                    names(tenx@meta.data))
-fig1d_reference_cell_ids <- if (fig1d_uses_corrected_clones) {
-  as.character(tenx$clone_id_old)
-} else {
-  as.character(tenx$clone_id)
-}
-fig1d_first_cell <- match(fig1d_clone_ids, fig1d_reference_cell_ids)
-stopifnot(!anyNA(fig1d_first_cell))
-
-# Extract the selected sparse columns once; only this small matrix is densified.
-fig1d_counts <- as.matrix(fig1d_raw[
-  fig1d_feature_ids, fig1d_first_cell, drop = FALSE
-])
+          length(fig1d_clone_ids) > 0L, length(fig1d_feature_ids) > 0L,
+          !anyNA(fig1d_feature_ids), !anyDuplicated(fig1d_feature_ids))
+fig1d_counts <- as.matrix(fig1d_raw[, fig1d_first_cell, drop = FALSE])
 colnames(fig1d_counts) <- fig1d_clone_ids
-stopifnot(identical(dim(fig1d_counts), c(50L, 10618L)))
 
 # Quantiles are calculated from all nonzero raw-cell values for each pMHC.
 # Use type-7 quantiles and replace the first boundary with zero.
@@ -179,48 +151,22 @@ entropies_cl <- apply(fig1d_bins, 2, function(column) {
   -sum(p * log2(p))
 })
 
-fig1d_max_abs_error <- max(abs(unname(entropies_cl) - unname(fig1d_expected)))
-if (!is.finite(fig1d_max_abs_error) || fig1d_max_abs_error > 1e-12) {
-  stop("Panel d does not reproduce the reference entropy vector; maximum ",
-       "absolute difference = ", format(fig1d_max_abs_error, digits = 16))
-}
-message("Figure 1d: recomputed ", length(entropies_cl),
-        " clone entropies; maximum reference difference = ",
-        format(fig1d_max_abs_error, digits = 3))
-
-fig1d_reference_cell_sizes <- if (fig1d_uses_corrected_clones) {
-  tenx$clone_size_old
-} else {
-  tenx$clone_size
-}
-stopifnot(isTRUE(all.equal(
-  as.numeric(fig1d_reference_cell_sizes[fig1d_first_cell]),
-  as.numeric(figure1d_reference$expected_clone_size[fig1d_clone_ids]))))
-fig1d_reference_mapping <- data.frame(
-  original_clone_id = fig1d_clone_ids,
+fig1d_GEM_mapping <- data.frame(
+  clone_id = fig1d_clone_ids,
   representative_GEM = colnames(fig1d_raw)[fig1d_first_cell],
-  original_GEM_row = fig1d_first_cell,
-  original_clone_size = as.numeric(fig1d_reference_cell_sizes[fig1d_first_cell]),
-  clone_id = as.character(tenx$clone_id[fig1d_first_cell]),
+  object_GEM_row = fig1d_first_cell,
   clone_size = as.numeric(tenx$clone_size[fig1d_first_cell]),
   clone_entropy = unname(entropies_cl), stringsAsFactors = FALSE)
-stopifnot(identical(is.na(fig1d_reference_mapping$clone_id),
-                    is.na(fig1d_reference_mapping$clone_size)))
-fig1d_data <- fig1d_reference_mapping[
-  !is.na(fig1d_reference_mapping$clone_id), , drop = FALSE]
-fig1d_data <- fig1d_data[order(fig1d_data$original_GEM_row), , drop = FALSE]
-fig1d_n_assigned_representatives <- nrow(fig1d_data)
-fig1d_data <- fig1d_data[!duplicated(fig1d_data$clone_id), , drop = FALSE]
-stopifnot(nrow(fig1d_data) > 0L, !anyDuplicated(fig1d_data$clone_id))
-fig1d_reference_mapping$retained_in_panel <-
-  fig1d_reference_mapping$representative_GEM %in% fig1d_data$representative_GEM
-fig1d_retention <- c(
-  original_representatives = nrow(fig1d_reference_mapping),
-  now_unassigned = nrow(fig1d_reference_mapping) - fig1d_n_assigned_representatives,
-  duplicate_corrected_representatives = fig1d_n_assigned_representatives - nrow(fig1d_data),
-  displayed_distinct_clones = nrow(fig1d_data))
-message("Figure 1d representative retention: ", paste(
-  names(fig1d_retention), fig1d_retention, sep = "=", collapse = "; "))
+fig1d_sizes_from_cells <- table(fig1d_cell_clone_ids)
+stopifnot(all(is.finite(fig1d_GEM_mapping$clone_size)),
+          all(fig1d_GEM_mapping$clone_size >= 1),
+          identical(fig1d_GEM_mapping$clone_size,
+                    as.numeric(fig1d_sizes_from_cells[fig1d_clone_ids])))
+fig1d_data <- fig1d_GEM_mapping
+fig1d_retention <- c(displayed_distinct_clones = nrow(fig1d_data))
+message("Figure 1d: calculated representative-GEM entropy for all ",
+        nrow(fig1d_data), " TCR clones using ", length(fig1d_feature_ids),
+        " pMHC features.")
 
 # Group clone sizes using the specified bin boundaries.
 fig1d_data$clone_size_bin <- dplyr::case_when(
@@ -238,7 +184,7 @@ fig1d_data$clone_entropy <- ifelse(
   fig1d_data$clone_entropy < 0, 0.01, fig1d_data$clone_entropy
 )
 if (any(fig1d_data$clone_entropy > 2.2)) {
-  warning("Panel d retains the original ylim(0, 2.2): observations above ",
+  warning("Panel d uses ylim(0, 2.2): observations above ",
           "2.2 are excluded before the boxplots and Wilcoxon tests.")
 }
 
@@ -374,24 +320,16 @@ fig1_add_source("Figure1c_HLA_entropy_boxplots", "c",
   rbind(fig1_c_box_table(fig1c_ones_data, 100),
         fig1_c_box_table(fig1c_tenx_data, 101)))
 
-# d: preserve the full frozen reference population, including excluded rows.
-# Frequencies of the five discretized bins reconstruct the plotted entropy
-# for each representative GEM.
-fig1_d_source_mapping <- fig1d_reference_mapping
-fig1_d_source_mapping$reference_order <- seq_len(nrow(fig1_d_source_mapping))
-fig1_d_source_mapping$reference_entropy <- as.numeric(fig1d_expected)
+# d: representative GEMs and the five discretized-bin frequencies.
+fig1_d_source_mapping <- fig1d_GEM_mapping
 for (bin in 0:4) {
   fig1_d_source_mapping[[paste0("entropy_bin_", bin, "_features")]] <-
     as.integer(colSums(fig1d_bins == bin))
 }
-fig1_d_source_mapping$exclusion_reason <- ifelse(
-  fig1_d_source_mapping$retained_in_panel, "retained",
-  ifelse(is.na(fig1_d_source_mapping$clone_id), "now_unassigned",
-         "duplicate_corrected_clone_later_representative"))
 stopifnot(all(rowSums(fig1_d_source_mapping[
   paste0("entropy_bin_", 0:4, "_features")]) == length(fig1d_feature_ids)))
-fig1_add_source("Figure1d_reference_GEM_mapping_and_entropy_bins", "d",
-  "All frozen representatives, old/current clones and sizes, retention and bin counts used for entropy.",
+fig1_add_source("Figure1d_GEM_mapping_and_entropy_bins", "d",
+  "First GEM of every nonmissing TCR clone ID, its saved size and bin counts used for entropy.",
   fig1_d_source_mapping)
 fig1_d_source_points <- fig1d_data
 fig1_d_source_points$clone_size_bin <- as.character(fig1_d_source_points$clone_size_bin)
@@ -529,15 +467,14 @@ fig1_add_source("Figure1f_Rosner_score_inputs", "f",
   "All raw first-GEM scores supplied to Rosner preprocessing, including features not displayed in f.",
   fig1_f_source_score_table)
 
-fig1_source_input_paths <- c(ones_file, tenx_file, file.path(
-  project_root, "Figure1d_reference.rds"))
+fig1_source_input_paths <- c(ones_file, tenx_file)
 fig1_add_source("Figure1b_c_d_e_f_input_provenance", "b,c,d,e,f",
-  "Input files used by this execution, with checksums; the manifest checks d but does not supply plotted entropy.",
-  data.frame(input = c("in_house_Seurat", "tenx_Seurat", "Figure1d_reference"),
-    path = normalizePath(fig1_source_input_paths, mustWork = TRUE),
+  "The two saved Seurat objects used by this execution, with checksums.",
+  data.frame(input = c("in_house_Seurat", "tenx_Seurat"),
+    path = fig1_source_input_paths,
     md5 = unname(tools::md5sum(fig1_source_input_paths)), stringsAsFactors = FALSE))
 fig1_add_source("Figure1b_c_d_e_f_settings", "b,c,d,e,f",
-  "Explicit numerical/display settings and reference-retention counts for these source tables.",
+  "Explicit numerical/display settings and clone counts for these source tables.",
   data.frame(
     panel = c("b,f", "b,f", "b,f", "c", "c", "d", "d", "d", "d", "d",
               "e", "e", "e", "e", "e", "f", "f", "f", "f", "f", "f", "f", "f",
@@ -548,7 +485,7 @@ fig1_add_source("Figure1b_c_d_e_f_settings", "b,c,d,e,f",
       "concordance_z_score_c", "concordance_fraction_c", "pval_dist", "rosner_alpha",
       "k", "params", "remove_for_params", "p_value_round_digits", "p_adjust_method",
       "adjusted_p_filter", names(fig1d_retention)),
-    value = c("BC390", ">5", "0;5;10", "100", "101", "50", "2", "TRUE", "0;2.2", "100",
+    value = c("BC390", ">5", "0;5;10", "100", "101", as.character(length(fig1d_feature_ids)), "2", "TRUE", "0;2.2", "100",
       fig1_example_clone, ">10", ">2", "1.2", "0.5", "t", "0.001", "10", "remove_topx", "2",
       "3", "BH", "<0.01", as.character(fig1d_retention)), stringsAsFactors = FALSE))
 
@@ -560,7 +497,7 @@ figure1_source_exports <- write_figure_source_tables(
   notes = c(
     "Panel a is the external BioRender schematic and has no computational source table.",
     "Panels b/c use the entropy values stored in the input objects.",
-    "Panel d entropy describes the frozen first representative GEM, not all cells of a clone. Saved clone sizes are used; unassigned and duplicate representatives are excluded.",
+    "Panel d includes every nonmissing TCR clone ID and uses its first GEM in the saved object column order. Entropy is calculated from that cell, not a clone mean; saved clone sizes are checked against the cell metadata.",
     "Panel d boxplots/tests apply y limits 0 to 2.2, use two-sided default Wilcoxon tests, and do not adjust the four comparisons.",
     "Panel e is computational, not a schematic. Its raw values are shared by the heatmap and strip plot; displayed jitter is not a measurement.",
     "Panel f uses the first GEM per clone as the sparse Rosner input and retains score/p-value pairing. Exported p-values are selected BH-adjusted values, not the full set of candidate tests.",

@@ -84,4 +84,8 @@ These scripts read `input_data/` and the HLA/pMHC annotations in `supplementary_
 
 Each figure has a `*_source_data_index.csv` listing its panel tables. The accompanying column schema and notes describe identifiers, units, settings and missing values. Heatmap tables include row and cell order. [Supplementary-table documentation](supplementary_tables/README.md) explains the formats and additional comparison inputs.
 
-Keep the helper scripts, `Figure1d_reference.rds`, `input_data/`, `object_preparation/` and `supplementary_tables/` with the figure scripts.
+Figure 1 reads only the two saved Seurat objects. Panel d includes every nonmissing TCR clone ID in `tenx`, selects its first GEM in the object's column order and checks its size against the cell metadata. Entropy is calculated from that representative cell's raw pMHC counts; it is not an average across the clone. All clones are retained before grouping by size, with no random clone subsampling.
+
+The 50-row [10x pMHC annotation](supplementary_tables/tenx_pmhc_annotation.csv) is also stored in `tenx@misc$pmhc` and included in `tenx_inputs.zip` from [Zenodo](https://doi.org/10.5281/zenodo.24969090). `Barcode` matches the pMHC assay rownames; `pmhc` gives the labels used in `pMHC_classification`. `Prepare_tenx.R` attaches this table when rebuilding the object.
+
+Keep the helper scripts, `input_data/`, `object_preparation/` and `supplementary_tables/` with the figure scripts.

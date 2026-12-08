@@ -22,7 +22,4 @@ f,remove_for_params,2
 f,p_value_round_digits,3
 f,p_adjust_method,BH
 f,adjusted_p_filter,<0.01
-d,original_representatives,10618
-d,now_unassigned,73
-d,duplicate_corrected_representatives,240
-d,displayed_distinct_clones,10305
+d,displayed_distinct_clones,69345

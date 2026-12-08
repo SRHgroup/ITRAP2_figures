@@ -1,4 +1,3 @@
 input,path,md5
-in_house_Seurat,/net/kvasir/pool/projects1/pmhc_denoise/1OS_dataset/ones.Rds,12c3d7fd7e558663cf494918951b8fba
-tenx_Seurat,/net/kvasir/pool/projects1/pmhc_denoise/itrap_dataset/10x_Dataset_NOGEX_.Rds,3df68216d0c234258a43316413e8cc0a
-Figure1d_reference,/net/kvasir/pool/projects1/pmhc_denoise/scripts/Figures/figures_repo/Figure1d_reference.rds,ef00f67eade621ea39c82961b0bb32b4
+in_house_Seurat,./input_data/saved_objects/ones.Rds,12c3d7fd7e558663cf494918951b8fba
+tenx_Seurat,./input_data/saved_objects/10x_Dataset_NOGEX_.Rds,3df68216d0c234258a43316413e8cc0a
