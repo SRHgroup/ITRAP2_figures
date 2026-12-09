@@ -113,7 +113,7 @@ fig5_source_tables <- c(list(
     version = unname(fig5_package_versions))))
 fig5_descriptions <- c(
   Figure5_validation_summary = "Full final 20-column staining summary: every labelled tested pair, both structural scores, sequences/CDRs and available ITRAP2 metrics; includes pairs outside the main plotted cohort.",
-  Figure5_staining_records = "Original replicate-preserving staining records in source order; supplied statuses and cytometry text are preserved, not reclassified.",
+  Figure5_staining_records = "Current staining records in source order, including supplied restaining labels and cytometry measurements; CD3 counts are distinct from tetramer-positive event counts.",
   Figure5_pair_cohort = "All stained pairs, conservative collapsed labels, replicate counts, plotting eligibility and missing-assignment exclusions.",
   fig5_b_result$descriptions,
   Figure5c_calibration_pairs = "One row per assigned/tested pair, all source confidence metrics and resolved label indicators; unresolved pairs retained explicitly.",
@@ -136,6 +136,7 @@ fig5_notes <- c(
   "The final validation summary covers the full labelled staining cohort; the figure follows the original intersection with stored eligible ITRAP2 assignments. Missing pair metrics are not imputed.",
   "Summary structural scores are retained as supplied decimal text to preserve precision. Both af_confidence and ipsae_d0dom are included; the main figure uses AF confidence.",
   "ITRAP2_TCR-PMHC_validation.csv supplies the original staining records and structural scores; source record-order columns preserve replicates and unmatched score records.",
+  "The 2026-12-09 restaining update replaces one measurement record per restained pair. CD3 frequency/count are separate optional fields; unsupplied tetramer-positive event counts are missing, not inferred.",
   "Only yes/no labels contribute TP/FP/FN and performance denominators. Unresolved pairs still contribute observed cutoff candidates and the original minimum 20% retained-pair rule.",
   "The same tested cohort selects and describes thresholds. These are exploratory in-sample operating points, not independently validated predictive performance.",
   "P-values pass at <= cutoff; other metrics pass at >= cutoff. Tied maximum F2 values use the first cutoff in ascending order, as in the source script.",

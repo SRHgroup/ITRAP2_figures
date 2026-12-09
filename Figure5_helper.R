@@ -12,6 +12,9 @@ fig5_prepare_data <- function(ones, validation_path, hla_table = NULL) {
     col_types = readr::cols(.default = readr::col_character()))
   staining_columns <- c("TCR_name", "HLA", "peptide", "Mean_CD3", "mean_PE",
     "Mean_APC", "Mean_MFI", "Freq_event", "Count", "Status")
+  # Optional restaining metadata are retained in the source-data export.
+  staining_columns <- c(staining_columns, intersect(c("New_TCR_ID", "CD3_freq_parent",
+    "CD3_count", "Status_note", "staining_update"), names(validation_input)))
   structural_columns <- c("clone_id", "pMHC_classification", "af_confidence", "ipsae_d0dom")
   stopifnot(all(c(staining_columns, structural_columns,
     "staining_record_order", "structural_record_order") %in% names(validation_input)))

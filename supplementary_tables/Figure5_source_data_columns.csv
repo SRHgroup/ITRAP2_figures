@@ -25,10 +25,15 @@ Figure5_staining_records.csv,peptide,character,0
 Figure5_staining_records.csv,Mean_CD3,character,0
 Figure5_staining_records.csv,mean_PE,character,0
 Figure5_staining_records.csv,Mean_APC,character,0
-Figure5_staining_records.csv,Mean_MFI,character,22
+Figure5_staining_records.csv,Mean_MFI,character,33
 Figure5_staining_records.csv,Freq_event,character,0
-Figure5_staining_records.csv,Count,character,0
+Figure5_staining_records.csv,Count,character,17
 Figure5_staining_records.csv,Status,character,0
+Figure5_staining_records.csv,New_TCR_ID,character,80
+Figure5_staining_records.csv,CD3_freq_parent,character,80
+Figure5_staining_records.csv,CD3_count,character,80
+Figure5_staining_records.csv,Status_note,character,80
+Figure5_staining_records.csv,staining_update,character,80
 Figure5_pair_cohort.csv,TCR_name,character,0
 Figure5_pair_cohort.csv,HLA,character,0
 Figure5_pair_cohort.csv,peptide,character,0

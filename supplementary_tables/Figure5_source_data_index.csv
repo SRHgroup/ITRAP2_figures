@@ -1,19 +1,19 @@
 figure,panel,filename,description,rows,columns,generated_by,md5
-5,all,Figure5_validation_summary.csv,"Full final 20-column staining summary: every labelled tested pair, both structural scores, sequences/CDRs and available ITRAP2 metrics; includes pairs outside the main plotted cohort.",92,20,Figure5.R,7d63f1f35880e86bf5a5a6f5a27870dc
-5,all,Figure5_staining_records.csv,"Original replicate-preserving staining records in source order; supplied statuses and cytometry text are preserved, not reclassified.",97,10,Figure5.R,54a88fdb99c47e1fdc42e0496128ef12
-5,all,Figure5_pair_cohort.csv,"All stained pairs, conservative collapsed labels, replicate counts, plotting eligibility and missing-assignment exclusions.",92,25,Figure5.R,2b5bb0bb1a9f4dfa7fb7ec2d095dc725
+5,all,Figure5_validation_summary.csv,"Full final 20-column staining summary: every labelled tested pair, both structural scores, sequences/CDRs and available ITRAP2 metrics; includes pairs outside the main plotted cohort.",92,20,Figure5.R,6a66ac4f50456f6828e88dd330c94625
+5,all,Figure5_staining_records.csv,"Current staining records in source order, including supplied restaining labels and cytometry measurements; CD3 counts are distinct from tetramer-positive event counts.",97,15,Figure5.R,1e2c3c151c7aad20c56228261f43492d
+5,all,Figure5_pair_cohort.csv,"All stained pairs, conservative collapsed labels, replicate counts, plotting eligibility and missing-assignment exclusions.",92,25,Figure5.R,b3eeb5d15a38dcdc40b79112bc79f9a7
 5,b,Figure5b_heatmap_values.csv,Unrounded saved raw pMHC UMI values in actual heatmap row/GEM order; no clipping or normalization.,29844,7,Figure5.R,8797fd7d4f8beebd714e04a463c87a10
 5,b,Figure5b_row_order.csv,"Actual top-to-bottom candidate pMHC rows, following the installed helper's assay/annotation order.",36,3,Figure5.R,5afa5e230186f6d610ed4db3a68bf88b
 5,b,Figure5b_GEM_order.csv,Actual left-to-right GEM order and donor-qualified clone/colour annotations.,829,9,Figure5.R,320ca70a57d0c479ad0c0c6d5cd6f4f0
 5,b,Figure5b_clone_order.csv,"Selected post-overlap tested clones sorted by donor, descending stored size and clone ID; displayed cell counts retained separately.",62,6,Figure5.R,cd7c97e1f6a25aedb7e9676d414cc287
-5,b,Figure5b_validation_frames.csv,"One frame per tested pair; any positive replicate gives black, all other statuses green4. Exact geometry and skipped-pair indicators retained.",90,14,Figure5.R,487f3c2b8048f03b7e171c0044d6a0f1
+5,b,Figure5b_validation_frames.csv,"One frame per tested pair; any positive replicate gives black, all other statuses green4. Exact geometry and skipped-pair indicators retained.",90,14,Figure5.R,c0eaabd68bcc987452aaaf6a580d56f7
 5,b,Figure5b_colour_breaks.csv,Source raw-count colour anchors; automatic legend tick marks may differ from these interpolation anchors.,3,2,Figure5.R,8ae6826cbf816c89ec24041817b859dd
-5,"c,d",Figure5c_calibration_pairs.csv,"One row per assigned/tested pair, all source confidence metrics and resolved label indicators; unresolved pairs retained explicitly.",90,20,Figure5.R,8de3267b212b07d87c485f924ece8f7d
-5,c,Figure5c_threshold_profiles.csv,"All six source metrics at every observed finite cutoff; counts, F2/precision/sensitivity, unresolved retention and 20% eligibility flag.",369,21,Figure5.R,f2e5170858ca066004dbe6ac0101e917
-5,"c,d",Figure5c_selected_thresholds.csv,"Original first-maximum F2 rule among eligible cutoffs, one per metric; exact cutoff and displayed label retained.",6,23,Figure5.R,1e3b9994a1819d29c031ea727f7951b5
-5,c,Figure5c_plotted_values.csv,"Long-form values for the five main-figure threshold panels, including transformed p-value x coordinates and point sizes via n_selected.",1032,22,Figure5.R,939647b9c14f892ae835af97382b6a42
-5,d,Figure5d_pairs.csv,"Exact donor-faceted delta/AF points, statuses and disambiguated pMHC labels; no delta zoom or y-axis clipping.",90,23,Figure5.R,987c95310a967108a83ef2724da21199
+5,"c,d",Figure5c_calibration_pairs.csv,"One row per assigned/tested pair, all source confidence metrics and resolved label indicators; unresolved pairs retained explicitly.",90,20,Figure5.R,9a6540a9b3d4fc5d48ea1e7352288f08
+5,c,Figure5c_threshold_profiles.csv,"All six source metrics at every observed finite cutoff; counts, F2/precision/sensitivity, unresolved retention and 20% eligibility flag.",369,21,Figure5.R,48bbae7f467a4c51523d7d8f59cab739
+5,"c,d",Figure5c_selected_thresholds.csv,"Original first-maximum F2 rule among eligible cutoffs, one per metric; exact cutoff and displayed label retained.",6,23,Figure5.R,77d7f7d396f858d29d8b83979d5516b1
+5,c,Figure5c_plotted_values.csv,"Long-form values for the five main-figure threshold panels, including transformed p-value x coordinates and point sizes via n_selected.",1032,22,Figure5.R,75176de73bc38cf88b03cd755aa8353d
+5,d,Figure5d_pairs.csv,"Exact donor-faceted delta/AF points, statuses and disambiguated pMHC labels; no delta zoom or y-axis clipping.",90,23,Figure5.R,b8aea592c75526c4283eb8ac52e2dd65
 5,d,Figure5d_threshold_lines.csv,F2-selected delta and AF cutoffs drawn in all four donor facets.,2,2,Figure5.R,6ce11f948e9a78d6a1c927f8943af7f1
 5,all,Figure5_analysis_settings.csv,"Optimization, replicate-label, missing-score, threshold-tie and display conventions.",20,2,Figure5.R,88d64adfc23ac9608275a5cab4d81b57
-5,all,Figure5_inputs.csv,Primary input paths and MD5 checksums.,2,3,Figure5.R,060cff1de34eca4669752937ce4f3d29
+5,all,Figure5_inputs.csv,Primary input paths and MD5 checksums.,2,3,Figure5.R,17a8c0f6934086ebbc023f73e468fe9d
 5,all,Figure5_package_versions.csv,Versions of packages required by this reproduction script.,15,2,Figure5.R,4a77bfa91292ba77dd209b21eb21c5ca

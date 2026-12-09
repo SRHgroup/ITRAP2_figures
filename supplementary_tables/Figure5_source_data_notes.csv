@@ -7,6 +7,7 @@ Figure5a is an external schematic and has no numerical source-data table.
 The final validation summary covers the full labelled staining cohort; the figure follows the original intersection with stored eligible ITRAP2 assignments. Missing pair metrics are not imputed.
 Summary structural scores are retained as supplied decimal text to preserve precision. Both af_confidence and ipsae_d0dom are included; the main figure uses AF confidence.
 ITRAP2_TCR-PMHC_validation.csv supplies the original staining records and structural scores; source record-order columns preserve replicates and unmatched score records.
+"The 2026-12-09 restaining update replaces one measurement record per restained pair. CD3 frequency/count are separate optional fields; unsupplied tetramer-positive event counts are missing, not inferred."
 Only yes/no labels contribute TP/FP/FN and performance denominators. Unresolved pairs still contribute observed cutoff candidates and the original minimum 20% retained-pair rule.
 "The same tested cohort selects and describes thresholds. These are exploratory in-sample operating points, not independently validated predictive performance."
 "P-values pass at <= cutoff; other metrics pass at >= cutoff. Tied maximum F2 values use the first cutoff in ascending order, as in the source script."
